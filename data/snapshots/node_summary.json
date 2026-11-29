@@ -1,7 +1,7 @@
 {
     "schema_version": 1,
     "node_name": "Paris, France",
-    "generated_at": "2026-11-26T18:34:46.941820+00:00",
+    "generated_at": "2026-11-29T16:56:25.359643+00:00",
     "themes": {
         "footway_categories": {
             "kind": "categorical",
@@ -694,37 +694,37 @@
             "unknown": 254,
             "unknownPercent": 0.18,
             "invalid": 0,
-            "min": 0.010951,
-            "max": 22.297057,
-            "mean": 1.88847,
-            "median": 1.735797,
+            "min": 0.019165,
+            "max": 22.30527,
+            "mean": 1.896684,
+            "median": 1.744011,
             "bins": [
                 {
                     "label": "0–<2",
                     "lower": 0.0,
                     "upper": 2.0,
-                    "count": 82413,
+                    "count": 82303,
                     "color": "#90d743"
                 },
                 {
                     "label": "2–<4",
                     "lower": 2.0,
                     "upper": 4.0,
-                    "count": 50184,
+                    "count": 50270,
                     "color": "#35b779"
                 },
                 {
                     "label": "4–<6",
                     "lower": 4.0,
                     "upper": 6.0,
-                    "count": 2972,
+                    "count": 2996,
                     "color": "#21918c"
                 },
                 {
                     "label": "6–<8",
                     "lower": 6.0,
                     "upper": 8.0,
-                    "count": 1336,
+                    "count": 1332,
                     "color": "#31688e"
                 },
                 {
@@ -738,7 +738,7 @@
                     "label": "10+",
                     "lower": 10.0,
                     "upper": null,
-                    "count": 1138,
+                    "count": 1142,
                     "color": "#440154"
                 }
             ],
