@@ -65,17 +65,17 @@
     "geometry": "https://opensidewalkmap.github.io/paris/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-11-29T17:03:03+00:00",
+    "updated": "2026-11-29T18:11:18+00:00",
     "node_registry": {
       "Data Fetching": "2026-11-24T21:21:23Z",
-      "Versioning Data": "2026-11-22T16:08:41Z",
-      "Data Pre-Processing": "2026-11-29T16:29:02Z",
-      "Data Quality Tool": "2026-11-29T16:57:06Z",
+      "Versioning Data": "2026-11-29T18:00:36Z",
+      "Data Pre-Processing": "2026-11-29T18:00:58Z",
+      "Data Quality Tool": "2026-11-29T18:01:42Z",
       "Completeness Analysis": "2026-11-29T17:02:42Z",
-      "Statistical Charts": "2026-11-29T17:03:03Z",
-      "OSWM Codebase Revision": "6f811852641f5dfab29d522535556999c683d8eb",
-      "Pipeline Success": "2026-11-28T16:21:59Z",
-      "Wiki check for keys": "2026-11-22T16:22:57Z"
+      "Statistical Charts": "2026-11-29T18:01:55Z",
+      "OSWM Codebase Revision": "b4d81da73d73a92cbbcd57666ff484f3eb64b007",
+      "Pipeline Success": "2026-11-29T17:53:30Z",
+      "Wiki check for keys": "2026-11-29T18:11:18Z"
     }
   },
   "lineage": {
@@ -98,7 +98,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-11-29T17:03:03+00:00",
+    "generated_at": "2026-11-29T18:11:18+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "b4d81da73d73a92cbbcd57666ff484f3eb64b007",
@@ -113,10 +113,10 @@
     "download_url": "https://opensidewalkmap.github.io/paris/data/updates/versioning/other_footways_versioning.json",
     "media_type": "application/json",
     "format": "JSON",
-    "byte_size": 2092827,
+    "byte_size": 2095369,
     "checksum": {
       "algorithm": "SHA-256",
-      "value": "5506ff440b2661ead79e67e17d9c3e6b425691acbd1dd78b912c0fa46195f896"
+      "value": "260f36a508754761d4b602a93e33a4031d1ed8ad2f733fa0ab7b07cf9b620ef8"
     }
   },
   "links": [

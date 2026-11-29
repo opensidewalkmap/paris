@@ -70,17 +70,17 @@
     "geometry": "https://opensidewalkmap.github.io/paris/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-11-29T17:03:03+00:00",
+    "updated": "2026-11-29T18:11:18+00:00",
     "node_registry": {
       "Data Fetching": "2026-11-24T21:21:23Z",
-      "Versioning Data": "2026-11-22T16:08:41Z",
-      "Data Pre-Processing": "2026-11-29T16:29:02Z",
-      "Data Quality Tool": "2026-11-29T16:57:06Z",
+      "Versioning Data": "2026-11-29T18:00:36Z",
+      "Data Pre-Processing": "2026-11-29T18:00:58Z",
+      "Data Quality Tool": "2026-11-29T18:01:42Z",
       "Completeness Analysis": "2026-11-29T17:02:42Z",
-      "Statistical Charts": "2026-11-29T17:03:03Z",
-      "OSWM Codebase Revision": "6f811852641f5dfab29d522535556999c683d8eb",
-      "Pipeline Success": "2026-11-28T16:21:59Z",
-      "Wiki check for keys": "2026-11-22T16:22:57Z"
+      "Statistical Charts": "2026-11-29T18:01:55Z",
+      "OSWM Codebase Revision": "b4d81da73d73a92cbbcd57666ff484f3eb64b007",
+      "Pipeline Success": "2026-11-29T17:53:30Z",
+      "Wiki check for keys": "2026-11-29T18:11:18Z"
     }
   },
   "lineage": {
@@ -102,7 +102,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-11-29T17:03:03+00:00",
+    "generated_at": "2026-11-29T18:11:18+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "b4d81da73d73a92cbbcd57666ff484f3eb64b007",
@@ -117,10 +117,10 @@
     "download_url": "https://opensidewalkmap.github.io/paris/data/processed/other_footways/pedestrian_areas.parquet",
     "media_type": "application/vnd.apache.parquet",
     "format": "GeoParquet",
-    "byte_size": 1696273,
+    "byte_size": 1696305,
     "checksum": {
       "algorithm": "SHA-256",
-      "value": "d2f30fc77edfac8961cde986a87b094f18cd757c1e30c2cb8002460b599a3f16"
+      "value": "bc172aaaa71722973b85c1140086fb992eb2f119b42774fc3bc8f3df187b9bfa"
     }
   },
   "links": [
