@@ -82,10 +82,10 @@
     "download_url": "https://opensidewalkmap.github.io/paris/data/updates/yesterday.json",
     "media_type": "application/json",
     "format": "JSON",
-    "byte_size": 7681,
+    "byte_size": 4995,
     "checksum": {
       "algorithm": "SHA-256",
-      "value": "2f6dd6b5c1c9bec4b9aa5b85b0014653d53f9add9863cd8bd077a639f3c5acdc"
+      "value": "a8aa4068e53bfb3b995a42c48eac5d56f53f8461d949fc74a652df317d2e43cb"
     }
   },
   "links": [

@@ -82,10 +82,10 @@
     "download_url": "https://opensidewalkmap.github.io/paris/data/updates/pipeline_decision.json",
     "media_type": "application/json",
     "format": "JSON",
-    "byte_size": 367,
+    "byte_size": 353,
     "checksum": {
       "algorithm": "SHA-256",
-      "value": "325320a752b5bce11b3712e0cb446c6274ba1e096a8f2bb7e008ced0c29d0046"
+      "value": "8868f7887aec41dbdabf86ea721387e133b1bd69fcfda8cf6387ea6e2aecda42"
     }
   },
   "links": [
