@@ -70,16 +70,16 @@
     "geometry": "https://opensidewalkmap.github.io/paris/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-11-29T18:11:18+00:00",
+    "updated": "2026-12-03T10:05:34+00:00",
     "node_registry": {
-      "Data Fetching": "2026-11-24T21:21:23Z",
+      "Data Fetching": "2026-12-01T20:58:13Z",
       "Versioning Data": "2026-11-29T18:00:36Z",
-      "Data Pre-Processing": "2026-11-29T18:00:58Z",
-      "Data Quality Tool": "2026-11-29T18:01:42Z",
-      "Completeness Analysis": "2026-11-29T17:02:42Z",
-      "Statistical Charts": "2026-11-29T18:01:55Z",
+      "Data Pre-Processing": "2026-12-03T09:35:02Z",
+      "Data Quality Tool": "2026-12-03T10:01:18Z",
+      "Completeness Analysis": "2026-12-03T10:05:15Z",
+      "Statistical Charts": "2026-12-03T10:05:34Z",
       "OSWM Codebase Revision": "b4d81da73d73a92cbbcd57666ff484f3eb64b007",
-      "Pipeline Success": "2026-11-29T17:53:30Z",
+      "Pipeline Success": "2026-11-30T20:29:37Z",
       "Wiki check for keys": "2026-11-29T18:11:18Z"
     }
   },
@@ -102,7 +102,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-11-29T18:11:18+00:00",
+    "generated_at": "2026-12-03T10:05:34+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "b4d81da73d73a92cbbcd57666ff484f3eb64b007",
@@ -118,10 +118,10 @@
       "metadata": "https://opensidewalkmap.github.io/paris/metadata/processed/crossings.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 1509074,
+      "byte_size": 1510340,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "93f05a4050f374b4f3796f9b8d141834d0b8d7685357099eeb7f4975530cb9e2"
+        "value": "402662615fe26e57df87a3d0641b26001122b20a90a51f609cd6769a8f9d21eb"
       }
     },
     {
@@ -130,10 +130,10 @@
       "metadata": "https://opensidewalkmap.github.io/paris/metadata/processed/kerbs.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 1157281,
+      "byte_size": 1160845,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "e4f3b9a9716d16584e979788f31137420ee1bf615ca85b9e82d346e6e3c44bc7"
+        "value": "473272ec3b2522c58fb311b53b56fcd92abd686ecbf70bc2ba6cae7cee6a29d8"
       }
     },
     {
@@ -142,10 +142,10 @@
       "metadata": "https://opensidewalkmap.github.io/paris/metadata/processed/other_footways.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 4238798,
+      "byte_size": 4234832,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "47691f5ebb726323a526514ddf880e54d5db402500affd11102ccc1d0427e88a"
+        "value": "90247d6bd03bd6b2bbd1a46b9a2b37da0f14d5e9c6422c5ca3db1e44a1d26231"
       }
     },
     {
@@ -154,10 +154,10 @@
       "metadata": "https://opensidewalkmap.github.io/paris/metadata/processed/roads_for_completeness.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 2191376,
+      "byte_size": 2197148,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "1026c3024168a65670ce1c97ddb967ca0d594d9a7eb3433639c170a3d7f36543"
+        "value": "6f1ea4ddc960b57df32344f0a77cc88daaf0a1fbec35af2d55bfdc76790d88c7"
       }
     },
     {
@@ -178,10 +178,10 @@
       "metadata": "https://opensidewalkmap.github.io/paris/metadata/processed/sidewalks.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 3137566,
+      "byte_size": 3149664,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "ce690de10278472c76a8c8c25c90f6f5709a8e3e148f70d0e2fa43979172ed1a"
+        "value": "fc0540c6e2bd746fd27335b5814f595118eabc3ee7069b483fc968ef5f3da1aa"
       }
     }
   ],

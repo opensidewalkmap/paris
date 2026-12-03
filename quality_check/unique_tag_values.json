@@ -1967,6 +1967,7 @@
             "2025-03-11",
             "2024-12-21",
             "2026-05-25",
+            "2026-11-25",
             "2026-03-08"
         ],
         "check_date:traffic_signals:vibration": [
@@ -1985,7 +1986,8 @@
             "2024-11-26",
             "2025-02-22",
             "2025-03-11",
-            "2026-05-25"
+            "2026-05-25",
+            "2026-11-25"
         ],
         "check_date:crossing": [
             "2024-08-24",
@@ -2777,10 +2779,6 @@
             "removable",
             "flexible"
         ],
-        "swing_gate:type": [
-            "double",
-            "single"
-        ],
         "entrance": [
             "main",
             "yes",
@@ -3099,6 +3097,7 @@
             "Rue Élisa Lemonnier",
             "Rue Riesener",
             "Rue Saint-Hyacinthe",
+            "Rue de la Sourdière",
             "Place Mireille",
             "Rue de Choiseul",
             "Rue de Louvois",
@@ -4123,6 +4122,7 @@
             "Rue Saint-Yves",
             "Allée Jacques Garnerin",
             "Passage Beaufils",
+            "Rue Gomboust",
             "Rue du Bouloi",
             "Place Sainte-Marthe",
             "Rue du Rocher",
@@ -6510,6 +6510,7 @@
             "Q1294787",
             "Q358325",
             "Q314681",
+            "Q1578663",
             "Q232453",
             "Q273883",
             "Q1605835",
@@ -8754,6 +8755,10 @@
         "noexit": [
             "yes"
         ],
+        "swing_gate:type": [
+            "double",
+            "single"
+        ],
         "vehicle": [
             "no",
             "emergency",
@@ -9275,10 +9280,10 @@
             "BMO arrêté n°2013 P 0013",
             "FR:zone20",
             "BMO arrêté n°2016 P 0087",
+            "sign",
             "BMO Arrêté n° 2018 P11931",
             "BMO arrêté n°2014 P 0404",
             "BMO arrêté n°2013P0875",
-            "sign",
             "BMO Arrêté n°2017P10115",
             "BMO arrêté n°2013P0954",
             "BMO arrêté n°2013P0902",
@@ -10077,6 +10082,7 @@
         ],
         "parking:left:orientation": [
             "parallel",
+            "diagonal",
             "perpendicular"
         ],
         "parking:right": [
@@ -10827,6 +10833,9 @@
         "parking:restriction": [
             "no_parking"
         ],
+        "bicycle:signed": [
+            "yes"
+        ],
         "source:name": [
             "survey",
             "cadastre-dgi-fr source : Direction Générale des Impôts - Cadastre. Mise à jour : 2015",
@@ -11056,9 +11065,6 @@
             "no"
         ],
         "historic": [
-            "yes"
-        ],
-        "bicycle:signed": [
             "yes"
         ],
         "cycleway:right:smoothness": [
