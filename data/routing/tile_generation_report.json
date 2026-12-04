@@ -4,5 +4,5 @@
   "source": "network.parquet",
   "source_layer": "routing",
   "input_features": 101126,
-  "filesize": 32242203
+  "filesize": 32242202
 }

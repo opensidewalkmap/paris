@@ -70,16 +70,16 @@
     "geometry": "https://opensidewalkmap.github.io/paris/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-03T10:05:34+00:00",
+    "updated": "2026-12-04T16:40:45+00:00",
     "node_registry": {
       "Data Fetching": "2026-12-01T20:58:13Z",
       "Versioning Data": "2026-11-29T18:00:36Z",
-      "Data Pre-Processing": "2026-12-03T09:35:02Z",
-      "Data Quality Tool": "2026-12-03T10:01:18Z",
-      "Completeness Analysis": "2026-12-03T10:05:15Z",
-      "Statistical Charts": "2026-12-03T10:05:34Z",
+      "Data Pre-Processing": "2026-12-04T16:16:59Z",
+      "Data Quality Tool": "2026-12-04T16:37:47Z",
+      "Completeness Analysis": "2026-12-04T16:40:26Z",
+      "Statistical Charts": "2026-12-04T16:40:45Z",
       "OSWM Codebase Revision": "b4d81da73d73a92cbbcd57666ff484f3eb64b007",
-      "Pipeline Success": "2026-11-30T20:29:37Z",
+      "Pipeline Success": "2026-12-03T10:52:56Z",
       "Wiki check for keys": "2026-11-29T18:11:18Z"
     }
   },
@@ -101,11 +101,11 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-03T10:05:34+00:00",
+    "generated_at": "2026-12-04T16:40:45+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
-      "commit": "b4d81da73d73a92cbbcd57666ff484f3eb64b007",
-      "commit_date": "2026-11-28T15:11:44-03:00"
+      "commit": "3a3b8c5f209682d66afbcf8a93372a9cb987e518",
+      "commit_date": "2026-12-03T21:33:58-03:00"
     },
     "source_root": "data",
     "deterministic": true
@@ -116,10 +116,10 @@
     "download_url": "https://opensidewalkmap.github.io/paris/data/tiles/potential_footways.pmtiles",
     "media_type": "application/vnd.pmtiles",
     "format": "PMTiles",
-    "byte_size": 75451567,
+    "byte_size": 75451085,
     "checksum": {
       "algorithm": "SHA-256",
-      "value": "6f60e726e6e5db29234d336c1faf962582402fe50301ef861d9116a1c38e5ec7"
+      "value": "0ed7345b92efa81748bf08d360a3b2c060433433b6a18e1b0bc6100af2a0e201"
     }
   },
   "links": [
