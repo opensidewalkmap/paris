@@ -521,9 +521,6 @@
         "dog": [
             "yes"
         ],
-        "maxspeed": [
-            "30"
-        ],
         "zone:traffic": [
             "FR:urban"
         ],
@@ -594,7 +591,6 @@
             "no"
         ],
         "sidewalk": [
-            "both",
             "yes",
             "continuous",
             "separate"
@@ -1809,7 +1805,6 @@
             "2018-02-27",
             "2018-05-27",
             "2020-12-03",
-            "2018-02-28",
             "2018-09-09",
             "2018-04",
             "2017-12-20",
@@ -1962,6 +1957,7 @@
             "2025-04-18",
             "2025-05-02",
             "2024-11-26",
+            "2026-12-03",
             "2025-06-16",
             "2025-02-22",
             "2025-03-11",
@@ -1984,6 +1980,7 @@
             "2025-04-18",
             "2025-05-02",
             "2024-11-26",
+            "2026-12-03",
             "2025-02-22",
             "2025-03-11",
             "2026-05-25",
@@ -3412,7 +3409,6 @@
             "Allée Paul Deschanel",
             "Place du Palais Royal",
             "Villa Jean-Baptiste Luquet",
-            "Square Émile Zola",
             "Allée Jacques Higelin",
             "Allée du Puits",
             "Sentier du Chemin de Fer",
@@ -3884,7 +3880,6 @@
             "Passage des Tourelles",
             "Rue Pierre Rebière",
             "Rue des Degrés",
-            "Square du Docteur Blanche",
             "Passage Eugène Beaudouin",
             "Rue du Faubourg Saint-Denis",
             "Rue Volta",
@@ -4060,7 +4055,6 @@
             "Route du Champ de Manœuvre",
             "Route du Donjon",
             "Route de l'Artillerie",
-            "Avenue du Polygone",
             "Rue Ferdinand de Béhagle",
             "Accès Crypte Archéologique",
             "Rue de Coulmiers",
@@ -4854,7 +4848,6 @@
             "Impasse des Souhaits",
             "Villa des Hautes Traverses",
             "Place Tristan Bernard",
-            "Square du Périgord",
             "Sentier des Écuyers",
             "Square des Cardeurs",
             "Passage Monplaisir",
@@ -5738,7 +5731,8 @@
             "Corridor de Nîmes",
             "Corridor de Metz",
             "Corridor de Valenciennes",
-            "Place Denfert-Rochereau"
+            "Place Denfert-Rochereau",
+            "Square Émile Zola"
         ],
         "traffic_sign": [
             "FR:B54",
@@ -6855,7 +6849,6 @@
             "Q462583",
             "Q405748",
             "Q379949",
-            "Q850620",
             "Q2405773",
             "Q794916",
             "Q251037",
@@ -8229,7 +8222,7 @@
             "33",
             "14",
             "86",
-            "6",
+            "4",
             "16",
             "2",
             "80",
@@ -8247,7 +8240,6 @@
             "19",
             "18",
             "17",
-            "4",
             "5",
             "60",
             "45",
@@ -8268,6 +8260,7 @@
             "29",
             "37",
             "27",
+            "6",
             "148",
             "36",
             "26",
@@ -8373,9 +8366,6 @@
             "11",
             "154",
             "184"
-        ],
-        "lift_gate:type": [
-            "single"
         ],
         "emergency": [
             "yes",
@@ -9576,6 +9566,9 @@
         "defibrillator:location": [
             "Derrière les tapis de courses"
         ],
+        "lift_gate:type": [
+            "single"
+        ],
         "toilets:handwashing": [
             "yes"
         ],
@@ -10576,7 +10569,6 @@
             "no_parking"
         ],
         "parking:lane:both": [
-            "no",
             "parallel",
             "no_parking"
         ],
