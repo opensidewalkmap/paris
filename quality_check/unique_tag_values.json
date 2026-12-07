@@ -1782,7 +1782,6 @@
             "2021-01-07",
             "2017-06-29",
             "2018-03-26",
-            "2017-07-25",
             "2016-08-21",
             "2017-07-12",
             "2017-10-02",
@@ -1944,6 +1943,7 @@
             "2022-04-18",
             "2026-07-16",
             "2026-11-07",
+            "2026-12-06",
             "2026-09-07",
             "2026-08-30",
             "2021-05-16",
@@ -1968,6 +1968,7 @@
         ],
         "check_date:traffic_signals:vibration": [
             "2026-07-16",
+            "2026-12-06",
             "2026-08-30",
             "2026-05-26",
             "2023-11-21",
@@ -2202,6 +2203,9 @@
             "2024-06-16",
             "2023-09-08",
             "2024-04-24"
+        ],
+        "departures_board": [
+            "realtime"
         ],
         "fixme": [
             "J'ai ajouté cet arrêt de la ligne 86, qui manquait. Il faudrait l'ajouter dans la bonne relation sur le modèle de l'arrêt Crozatier dans l'autre direction."
@@ -7502,10 +7506,10 @@
             "metal",
             "concrete",
             "stone",
-            "wood",
             "steel",
             "marble",
             "granite",
+            "wood",
             "glass"
         ],
         "surface:colour": [

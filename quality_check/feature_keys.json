@@ -308,6 +308,7 @@
         "panoramax",
         "visibility",
         "check_date:kerb",
+        "departures_board",
         "fixme",
         "crossing:continuous",
         "kerb:approach_aid",

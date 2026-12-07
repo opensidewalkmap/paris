@@ -2,8 +2,8 @@
     "provider": "geofabrik_pbf",
     "region": "ile-de-france",
     "source_url": "https://download.geofabrik.de/europe/france/ile-de-france/ile-de-france-latest.osm.pbf",
-    "snapshot_timestamp": "2026-12-05T21:22:02Z",
-    "acquired_at": "2026-12-06T16:45:20Z",
-    "sha256": "fb0e03e76dc317d3179a5bb2dbb34cf99dfbec6cc32dd34ebd960d0e4b38886f",
+    "snapshot_timestamp": "2026-12-06T21:21:20Z",
+    "acquired_at": "2026-12-07T21:39:54Z",
+    "sha256": "926d5e6ec6cb7756ba7d044f596c2f525e23994470be1fbee2cae09c001a2e0a",
     "cache_hit": false
 }
