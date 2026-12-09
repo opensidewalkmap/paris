@@ -4,251 +4,235 @@
     <title>OSWM Watcher Changeset Activity - Paris, France</title>
     <link>https://opensidewalkmap.github.io/paris/hub/watcher/index.html</link>
     <description>OSM changeset activity monitoring and deletion watch for OpenSidewalkMap interest features in Paris, France.</description>
-    <lastBuildDate>Tue, 08 Dec 2026 21:04:59 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 23:52:17 GMT</lastBuildDate>
     <item>
-        <title>[Activity] OSM Changeset 192971864 by BertMule (5 additions, 5 modifications, 0 deletions)</title>
-        <link>https://www.openstreetmap.org/changeset/192971864</link>
-        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 192971864&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/BertMule&quot;&gt;BertMule&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Ways.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-    &lt;li&gt;Additions (creations): 5&lt;/li&gt;
-    &lt;li&gt;Modifications (tags/geom): 5&lt;/li&gt;
-    &lt;li&gt;Deletions: 0&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/192971864&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/192971864&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
-</description>
-        <pubDate>Mon, 07 Dec 2026 16:12:00 GMT</pubDate>
-        <guid isPermaLink="false">activity_192971864</guid>
-    </item>
-    <item>
-        <title>[Activity] OSM Changeset 192970964 by Benoît C MdP (3 additions, 5 modifications, 0 deletions)</title>
-        <link>https://www.openstreetmap.org/changeset/192970964</link>
-        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 192970964&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/Benoît C MdP&quot;&gt;Benoît C MdP&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Mise à jour de la voirie&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-    &lt;li&gt;Additions (creations): 3&lt;/li&gt;
-    &lt;li&gt;Modifications (tags/geom): 5&lt;/li&gt;
-    &lt;li&gt;Deletions: 0&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/192970964&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/192970964&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
-</description>
-        <pubDate>Mon, 07 Dec 2026 15:52:35 GMT</pubDate>
-        <guid isPermaLink="false">activity_192970964</guid>
-    </item>
-    <item>
-        <title>[Activity] OSM Changeset 192971501 by BertMule (0 additions, 5 modifications, 0 deletions)</title>
-        <link>https://www.openstreetmap.org/changeset/192971501</link>
-        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 192971501&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/BertMule&quot;&gt;BertMule&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Ways.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-    &lt;li&gt;Additions (creations): 0&lt;/li&gt;
-    &lt;li&gt;Modifications (tags/geom): 5&lt;/li&gt;
-    &lt;li&gt;Deletions: 0&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/192971501&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/192971501&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
-</description>
-        <pubDate>Mon, 07 Dec 2026 16:03:15 GMT</pubDate>
-        <guid isPermaLink="false">activity_192971501</guid>
-    </item>
-    <item>
-        <title>[Activity] OSM Changeset 192970186 by BertMule (0 additions, 4 modifications, 0 deletions)</title>
-        <link>https://www.openstreetmap.org/changeset/192970186</link>
-        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 192970186&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/BertMule&quot;&gt;BertMule&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Park, forest.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-    &lt;li&gt;Additions (creations): 0&lt;/li&gt;
-    &lt;li&gt;Modifications (tags/geom): 4&lt;/li&gt;
-    &lt;li&gt;Deletions: 0&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/192970186&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/192970186&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
-</description>
-        <pubDate>Mon, 07 Dec 2026 15:34:53 GMT</pubDate>
-        <guid isPermaLink="false">activity_192970186</guid>
-    </item>
-    <item>
-        <title>[Activity] OSM Changeset 192975393 by BertMule (1 additions, 2 modifications, 0 deletions)</title>
-        <link>https://www.openstreetmap.org/changeset/192975393</link>
-        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 192975393&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/BertMule&quot;&gt;BertMule&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Sports.&lt;/p&gt;
+        <title>[Activity] OSM Changeset 193024756 by Luca Giovannangeli (1 additions, 10 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193024756</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193024756&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/Luca Giovannangeli&quot;&gt;Luca Giovannangeli&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Modifications de tracés de rues et d&amp;#x27;infrastructures à Montreuil&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
     &lt;li&gt;Additions (creations): 1&lt;/li&gt;
+    &lt;li&gt;Modifications (tags/geom): 10&lt;/li&gt;
+    &lt;li&gt;Deletions: 0&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193024756&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193024756&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+</description>
+        <pubDate>Tue, 08 Dec 2026 18:37:57 GMT</pubDate>
+        <guid isPermaLink="false">activity_193024756</guid>
+    </item>
+    <item>
+        <title>[Activity] OSM Changeset 193021855 by g_turri (0 additions, 8 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193021855</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193021855&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/g_turri&quot;&gt;g_turri&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Specify whether kerbs have tactile paving&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+    &lt;li&gt;Additions (creations): 0&lt;/li&gt;
+    &lt;li&gt;Modifications (tags/geom): 8&lt;/li&gt;
+    &lt;li&gt;Deletions: 0&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193021855&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193021855&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+</description>
+        <pubDate>Tue, 08 Dec 2026 17:26:05 GMT</pubDate>
+        <guid isPermaLink="false">activity_193021855</guid>
+    </item>
+    <item>
+        <title>[Activity] OSM Changeset 193021846 by g_turri (0 additions, 8 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193021846</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193021846&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/g_turri&quot;&gt;g_turri&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Determine the heights of kerbs&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+    &lt;li&gt;Additions (creations): 0&lt;/li&gt;
+    &lt;li&gt;Modifications (tags/geom): 8&lt;/li&gt;
+    &lt;li&gt;Deletions: 0&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193021846&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193021846&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+</description>
+        <pubDate>Tue, 08 Dec 2026 17:25:59 GMT</pubDate>
+        <guid isPermaLink="false">activity_193021846</guid>
+    </item>
+    <item>
+        <title>[Activity] OSM Changeset 193021886 by g_turri (0 additions, 7 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193021886</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193021886&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/g_turri&quot;&gt;g_turri&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Specify path surfaces&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+    &lt;li&gt;Additions (creations): 0&lt;/li&gt;
+    &lt;li&gt;Modifications (tags/geom): 7&lt;/li&gt;
+    &lt;li&gt;Deletions: 0&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193021886&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193021886&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+</description>
+        <pubDate>Tue, 08 Dec 2026 17:26:51 GMT</pubDate>
+        <guid isPermaLink="false">activity_193021886</guid>
+    </item>
+    <item>
+        <title>[Activity] OSM Changeset 193018046 by MaxR_6429 (3 additions, 2 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193018046</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193018046&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/MaxR_6429&quot;&gt;MaxR_6429&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; la defense : infras cyclables&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+    &lt;li&gt;Additions (creations): 3&lt;/li&gt;
     &lt;li&gt;Modifications (tags/geom): 2&lt;/li&gt;
     &lt;li&gt;Deletions: 0&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/192975393&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/192975393&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193018046&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193018046&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
 </description>
-        <pubDate>Mon, 07 Dec 2026 17:52:18 GMT</pubDate>
-        <guid isPermaLink="false">activity_192975393</guid>
+        <pubDate>Tue, 08 Dec 2026 15:58:08 GMT</pubDate>
+        <guid isPermaLink="false">activity_193018046</guid>
     </item>
     <item>
-        <title>[Activity] OSM Changeset 192959784 by Ererfel (0 additions, 3 modifications, 0 deletions)</title>
-        <link>https://www.openstreetmap.org/changeset/192959784</link>
-        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 192959784&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/Ererfel&quot;&gt;Ererfel&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Specify path surfaces&lt;/p&gt;
+        <title>[Activity] OSM Changeset 193021870 by g_turri (0 additions, 3 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193021870</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193021870&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/g_turri&quot;&gt;g_turri&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Specify whether traffic signals have sound signals&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
     &lt;li&gt;Additions (creations): 0&lt;/li&gt;
     &lt;li&gt;Modifications (tags/geom): 3&lt;/li&gt;
     &lt;li&gt;Deletions: 0&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/192959784&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/192959784&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193021870&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193021870&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
 </description>
-        <pubDate>Mon, 07 Dec 2026 11:38:20 GMT</pubDate>
-        <guid isPermaLink="false">activity_192959784</guid>
+        <pubDate>Tue, 08 Dec 2026 17:26:29 GMT</pubDate>
+        <guid isPermaLink="false">activity_193021870</guid>
     </item>
     <item>
-        <title>[Activity] OSM Changeset 192975168 by BertMule (1 additions, 1 modifications, 0 deletions)</title>
-        <link>https://www.openstreetmap.org/changeset/192975168</link>
-        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 192975168&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/BertMule&quot;&gt;BertMule&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Sports.&lt;/p&gt;
+        <title>[Activity] OSM Changeset 193021866 by g_turri (0 additions, 3 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193021866</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193021866&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/g_turri&quot;&gt;g_turri&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Specify whether traffic signals have a button for pedestrians&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+    &lt;li&gt;Additions (creations): 0&lt;/li&gt;
+    &lt;li&gt;Modifications (tags/geom): 3&lt;/li&gt;
+    &lt;li&gt;Deletions: 0&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193021866&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193021866&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+</description>
+        <pubDate>Tue, 08 Dec 2026 17:26:24 GMT</pubDate>
+        <guid isPermaLink="false">activity_193021866</guid>
+    </item>
+    <item>
+        <title>[Activity] OSM Changeset 193021863 by g_turri (0 additions, 3 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193021863</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193021863&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/g_turri&quot;&gt;g_turri&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Specify whether traffic signals have tactile indications that it&amp;#x27;s safe to cross&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+    &lt;li&gt;Additions (creations): 0&lt;/li&gt;
+    &lt;li&gt;Modifications (tags/geom): 3&lt;/li&gt;
+    &lt;li&gt;Deletions: 0&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193021863&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193021863&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+</description>
+        <pubDate>Tue, 08 Dec 2026 17:26:19 GMT</pubDate>
+        <guid isPermaLink="false">activity_193021863</guid>
+    </item>
+    <item>
+        <title>[Activity] OSM Changeset 193011231 by jerome92370 (1 additions, 2 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193011231</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193011231&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/jerome92370&quot;&gt;jerome92370&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Villa d&amp;#x27;Alésia : lampadaires&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
     &lt;li&gt;Additions (creations): 1&lt;/li&gt;
-    &lt;li&gt;Modifications (tags/geom): 1&lt;/li&gt;
+    &lt;li&gt;Modifications (tags/geom): 2&lt;/li&gt;
     &lt;li&gt;Deletions: 0&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/192975168&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/192975168&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193011231&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193011231&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
 </description>
-        <pubDate>Mon, 07 Dec 2026 17:45:25 GMT</pubDate>
-        <guid isPermaLink="false">activity_192975168</guid>
+        <pubDate>Tue, 08 Dec 2026 13:39:52 GMT</pubDate>
+        <guid isPermaLink="false">activity_193011231</guid>
     </item>
     <item>
-        <title>[Activity] OSM Changeset 192971562 by BertMule (1 additions, 1 modifications, 0 deletions)</title>
-        <link>https://www.openstreetmap.org/changeset/192971562</link>
-        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 192971562&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/BertMule&quot;&gt;BertMule&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Ways.&lt;/p&gt;
+        <title>[Activity] OSM Changeset 193009316 by jerome92370 (0 additions, 3 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193009316</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193009316&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/jerome92370&quot;&gt;jerome92370&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Rues Brézin et Moulin vert : lampadaires&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
-    &lt;li&gt;Additions (creations): 1&lt;/li&gt;
-    &lt;li&gt;Modifications (tags/geom): 1&lt;/li&gt;
+    &lt;li&gt;Additions (creations): 0&lt;/li&gt;
+    &lt;li&gt;Modifications (tags/geom): 3&lt;/li&gt;
     &lt;li&gt;Deletions: 0&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/192971562&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/192971562&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193009316&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193009316&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
 </description>
-        <pubDate>Mon, 07 Dec 2026 16:04:47 GMT</pubDate>
-        <guid isPermaLink="false">activity_192971562</guid>
+        <pubDate>Tue, 08 Dec 2026 13:05:20 GMT</pubDate>
+        <guid isPermaLink="false">activity_193009316</guid>
     </item>
     <item>
-        <title>[Activity] OSM Changeset 192967005 by Ererfel (0 additions, 2 modifications, 0 deletions)</title>
-        <link>https://www.openstreetmap.org/changeset/192967005</link>
-        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 192967005&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/Ererfel&quot;&gt;Ererfel&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Specify whether kerbs have tactile paving&lt;/p&gt;
+        <title>[Activity] OSM Changeset 193031418 by Britzz (0 additions, 2 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193031418</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193031418&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/Britzz&quot;&gt;Britzz&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; feux, sons&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
     &lt;li&gt;Additions (creations): 0&lt;/li&gt;
     &lt;li&gt;Modifications (tags/geom): 2&lt;/li&gt;
     &lt;li&gt;Deletions: 0&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/192967005&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/192967005&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193031418&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193031418&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
 </description>
-        <pubDate>Mon, 07 Dec 2026 14:28:12 GMT</pubDate>
-        <guid isPermaLink="false">activity_192967005</guid>
+        <pubDate>Tue, 08 Dec 2026 21:46:27 GMT</pubDate>
+        <guid isPermaLink="false">activity_193031418</guid>
     </item>
     <item>
-        <title>[Activity] OSM Changeset 192959779 by Ererfel (0 additions, 2 modifications, 0 deletions)</title>
-        <link>https://www.openstreetmap.org/changeset/192959779</link>
-        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 192959779&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/Ererfel&quot;&gt;Ererfel&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Specify whether kerbs have tactile paving&lt;/p&gt;
+        <title>[Activity] OSM Changeset 193023446 by AurélienQ (1 additions, 1 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193023446</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193023446&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/AurélienQ&quot;&gt;AurélienQ&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; complétion d&amp;#x27;un chantier&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
-    &lt;li&gt;Additions (creations): 0&lt;/li&gt;
-    &lt;li&gt;Modifications (tags/geom): 2&lt;/li&gt;
+    &lt;li&gt;Additions (creations): 1&lt;/li&gt;
+    &lt;li&gt;Modifications (tags/geom): 1&lt;/li&gt;
     &lt;li&gt;Deletions: 0&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/192959779&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/192959779&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193023446&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193023446&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
 </description>
-        <pubDate>Mon, 07 Dec 2026 11:38:12 GMT</pubDate>
-        <guid isPermaLink="false">activity_192959779</guid>
+        <pubDate>Tue, 08 Dec 2026 18:05:20 GMT</pubDate>
+        <guid isPermaLink="false">activity_193023446</guid>
     </item>
     <item>
-        <title>[Activity] OSM Changeset 192976311 by BertMule (0 additions, 1 modifications, 0 deletions)</title>
-        <link>https://www.openstreetmap.org/changeset/192976311</link>
-        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 192976311&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/BertMule&quot;&gt;BertMule&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Sports.&lt;/p&gt;
+        <title>[Activity] OSM Changeset 193019471 by DawaWGB (0 additions, 1 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193019471</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193019471&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/DawaWGB&quot;&gt;DawaWGB&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Specify whether traffic signals have tactile indications that it&amp;#x27;s safe to cross&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
     &lt;li&gt;Additions (creations): 0&lt;/li&gt;
     &lt;li&gt;Modifications (tags/geom): 1&lt;/li&gt;
     &lt;li&gt;Deletions: 0&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/192976311&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/192976311&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193019471&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193019471&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
 </description>
-        <pubDate>Mon, 07 Dec 2026 18:18:43 GMT</pubDate>
-        <guid isPermaLink="false">activity_192976311</guid>
+        <pubDate>Tue, 08 Dec 2026 16:28:03 GMT</pubDate>
+        <guid isPermaLink="false">activity_193019471</guid>
     </item>
     <item>
-        <title>[Activity] OSM Changeset 192975284 by Ererfel (0 additions, 1 modifications, 0 deletions)</title>
-        <link>https://www.openstreetmap.org/changeset/192975284</link>
-        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 192975284&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/Ererfel&quot;&gt;Ererfel&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Survey tactile paving on steps&lt;/p&gt;
+        <title>[Activity] OSM Changeset 193017722 by MaxR_6429 (0 additions, 1 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193017722</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193017722&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/MaxR_6429&quot;&gt;MaxR_6429&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; la defense : infras cyclables&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
     &lt;li&gt;Additions (creations): 0&lt;/li&gt;
     &lt;li&gt;Modifications (tags/geom): 1&lt;/li&gt;
     &lt;li&gt;Deletions: 0&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/192975284&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/192975284&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193017722&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193017722&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
 </description>
-        <pubDate>Mon, 07 Dec 2026 17:49:14 GMT</pubDate>
-        <guid isPermaLink="false">activity_192975284</guid>
+        <pubDate>Tue, 08 Dec 2026 15:52:00 GMT</pubDate>
+        <guid isPermaLink="false">activity_193017722</guid>
     </item>
     <item>
-        <title>[Activity] OSM Changeset 192975230 by Ererfel (0 additions, 1 modifications, 0 deletions)</title>
-        <link>https://www.openstreetmap.org/changeset/192975230</link>
-        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 192975230&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/Ererfel&quot;&gt;Ererfel&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Specify step counts&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-    &lt;li&gt;Additions (creations): 0&lt;/li&gt;
-    &lt;li&gt;Modifications (tags/geom): 1&lt;/li&gt;
-    &lt;li&gt;Deletions: 0&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/192975230&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/192975230&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
-</description>
-        <pubDate>Mon, 07 Dec 2026 17:47:30 GMT</pubDate>
-        <guid isPermaLink="false">activity_192975230</guid>
-    </item>
-    <item>
-        <title>[Activity] OSM Changeset 192974962 by jerome92370 (0 additions, 1 modifications, 0 deletions)</title>
-        <link>https://www.openstreetmap.org/changeset/192974962</link>
-        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 192974962&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/jerome92370&quot;&gt;jerome92370&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Rue Thibaud : lampadaires&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-    &lt;li&gt;Additions (creations): 0&lt;/li&gt;
-    &lt;li&gt;Modifications (tags/geom): 1&lt;/li&gt;
-    &lt;li&gt;Deletions: 0&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/192974962&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/192974962&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
-</description>
-        <pubDate>Mon, 07 Dec 2026 17:38:40 GMT</pubDate>
-        <guid isPermaLink="false">activity_192974962</guid>
-    </item>
-    <item>
-        <title>[Activity] OSM Changeset 192970403 by BertMule (0 additions, 1 modifications, 0 deletions)</title>
-        <link>https://www.openstreetmap.org/changeset/192970403</link>
-        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 192970403&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/BertMule&quot;&gt;BertMule&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Park, forest.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-    &lt;li&gt;Additions (creations): 0&lt;/li&gt;
-    &lt;li&gt;Modifications (tags/geom): 1&lt;/li&gt;
-    &lt;li&gt;Deletions: 0&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/192970403&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/192970403&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
-</description>
-        <pubDate>Mon, 07 Dec 2026 15:39:22 GMT</pubDate>
-        <guid isPermaLink="false">activity_192970403</guid>
-    </item>
-    <item>
-        <title>[Activity] OSM Changeset 192967008 by Ererfel (0 additions, 1 modifications, 0 deletions)</title>
-        <link>https://www.openstreetmap.org/changeset/192967008</link>
-        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 192967008&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/Ererfel&quot;&gt;Ererfel&lt;/a&gt;&lt;/p&gt;
+        <title>[Activity] OSM Changeset 193017111 by bazgal (0 additions, 1 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193017111</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193017111&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/bazgal&quot;&gt;bazgal&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Specify path surfaces&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
@@ -256,26 +240,10 @@
     &lt;li&gt;Modifications (tags/geom): 1&lt;/li&gt;
     &lt;li&gt;Deletions: 0&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/192967008&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/192967008&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193017111&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193017111&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
 </description>
-        <pubDate>Mon, 07 Dec 2026 14:28:16 GMT</pubDate>
-        <guid isPermaLink="false">activity_192967008</guid>
-    </item>
-    <item>
-        <title>[Activity] OSM Changeset 192959790 by Ererfel (0 additions, 1 modifications, 0 deletions)</title>
-        <link>https://www.openstreetmap.org/changeset/192959790</link>
-        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 192959790&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/Ererfel&quot;&gt;Ererfel&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Determine the heights of kerbs&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-    &lt;li&gt;Additions (creations): 0&lt;/li&gt;
-    &lt;li&gt;Modifications (tags/geom): 1&lt;/li&gt;
-    &lt;li&gt;Deletions: 0&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/192959790&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/192959790&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
-</description>
-        <pubDate>Mon, 07 Dec 2026 11:38:29 GMT</pubDate>
-        <guid isPermaLink="false">activity_192959790</guid>
+        <pubDate>Tue, 08 Dec 2026 15:39:32 GMT</pubDate>
+        <guid isPermaLink="false">activity_193017111</guid>
     </item>
 </channel>
 </rss>
