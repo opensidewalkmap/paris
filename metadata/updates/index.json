@@ -65,17 +65,17 @@
     "geometry": "https://opensidewalkmap.github.io/paris/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-13T21:04:08+00:00",
+    "updated": "2026-12-13T23:53:51+00:00",
     "node_registry": {
       "Data Fetching": "2026-12-12T21:21:21Z",
-      "Versioning Data": "2026-12-06T18:19:41Z",
-      "Data Pre-Processing": "2026-12-13T20:53:34Z",
-      "Data Quality Tool": "2026-12-13T21:03:05Z",
+      "Versioning Data": "2026-12-13T23:41:55Z",
+      "Data Pre-Processing": "2026-12-13T23:42:17Z",
+      "Data Quality Tool": "2026-12-13T23:43:02Z",
       "Completeness Analysis": "2026-12-13T21:03:50Z",
-      "Statistical Charts": "2026-12-13T21:04:08Z",
-      "OSWM Codebase Revision": "35fe15b84b47bcaf8c306c1876087edf5f453aad",
-      "Pipeline Success": "2026-12-13T00:59:32Z",
-      "Wiki check for keys": "2026-12-06T18:30:56Z"
+      "Statistical Charts": "2026-12-13T23:43:15Z",
+      "OSWM Codebase Revision": "c0b0fbeb6ad6478bd73335cfd82d0297346d169b",
+      "Pipeline Success": "2026-12-13T21:22:36Z",
+      "Wiki check for keys": "2026-12-13T23:53:51Z"
     }
   },
   "lineage": {
@@ -98,7 +98,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-13T21:04:08+00:00",
+    "generated_at": "2026-12-13T23:53:51+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "c0b0fbeb6ad6478bd73335cfd82d0297346d169b",
@@ -141,7 +141,7 @@
       "byte_size": 3369,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "682ba8cbe27ee4887c60d8018e6a3c9dd71201e4eab8a19b9b2671d4f06e2eb4"
+        "value": "6de0be345a5a99095bc0ad8ee2872da1c422c3e65d6ec0925efca6dfc5c2b344"
       }
     },
     {
@@ -165,7 +165,7 @@
       "byte_size": 470,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "5a9030c47babee6a4fd63fdfcba112dd08d771de0f28baaabd0f6034c6187aa5"
+        "value": "e1725262b25eff9cb93f21a215326a66b225b571bc5798deee8bd1be587b9bd1"
       }
     },
     {
@@ -174,10 +174,10 @@
       "metadata": "https://opensidewalkmap.github.io/paris/metadata/updates/watcher_decision.json.metadata.json",
       "media_type": "application/json",
       "format": "JSON",
-      "byte_size": 276,
+      "byte_size": 275,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "2e772fd11928fde4cf0f696baa7c281ff5cc161d6afab00210254bcc1ef30582"
+        "value": "bb9834c4ad797e8d17af3e34994b1e869860423bc7c0e894180cdc0a7beefb76"
       }
     },
     {
