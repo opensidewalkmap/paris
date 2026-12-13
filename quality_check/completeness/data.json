@@ -1,7 +1,7 @@
 {
     "metadata": {
         "city": "Paris, France",
-        "generated_at": "2026-12-13T00:00:51.721813+00:00",
+        "generated_at": "2026-12-13T21:03:49.991901+00:00",
         "bounds": [
             2.224122,
             48.8155755,
@@ -162,12 +162,12 @@
                         {
                             "timestamp": "2026-12-12",
                             "road_length": 432561.7,
-                            "footway_length": 830508.3,
-                            "sidewalk_length": 705609.6,
+                            "footway_length": 830505.9,
+                            "sidewalk_length": 705606.4,
                             "footway_ratio": 1.92,
                             "sidewalk_ratio": 1.6312,
-                            "surface_ratio": 0.6737,
-                            "smoothness_ratio": 0.2756,
+                            "surface_ratio": 0.6738,
+                            "smoothness_ratio": 0.2758,
                             "width_ratio": 0.0044,
                             "tactile_paving_ratio": 0.35,
                             "wheelchair_ratio": 0.0028,
@@ -214,8 +214,8 @@
                         {
                             "timestamp": "2026-12-12",
                             "road_length": 494364.6,
-                            "footway_length": 1066871.6,
-                            "sidewalk_length": 824689.6,
+                            "footway_length": 1066872.5,
+                            "sidewalk_length": 824690.5,
                             "footway_ratio": 2.1581,
                             "sidewalk_ratio": 1.6682,
                             "surface_ratio": 0.7292,
@@ -322,12 +322,12 @@
                             "sidewalk_length": 296738.3,
                             "footway_ratio": 1.8176,
                             "sidewalk_ratio": 1.1775,
-                            "surface_ratio": 0.6215,
+                            "surface_ratio": 0.6217,
                             "smoothness_ratio": 0.1563,
                             "width_ratio": 0.0034,
-                            "tactile_paving_ratio": 0.2861,
+                            "tactile_paving_ratio": 0.2862,
                             "wheelchair_ratio": 0.0054,
-                            "kerb_ratio": 0.9033
+                            "kerb_ratio": 0.9034
                         }
                     ]
                 },
@@ -946,12 +946,12 @@
                         {
                             "timestamp": "2026-12-12",
                             "road_length": 166198.6,
-                            "footway_length": 401359.2,
-                            "sidewalk_length": 339024.0,
+                            "footway_length": 401356.8,
+                            "sidewalk_length": 339020.8,
                             "footway_ratio": 2.4149,
                             "sidewalk_ratio": 2.0399,
-                            "surface_ratio": 0.7329,
-                            "smoothness_ratio": 0.2745,
+                            "surface_ratio": 0.733,
+                            "smoothness_ratio": 0.2749,
                             "width_ratio": 0.0053,
                             "tactile_paving_ratio": 0.355,
                             "wheelchair_ratio": 0.0031,
@@ -998,8 +998,8 @@
                         {
                             "timestamp": "2026-12-12",
                             "road_length": 136128.0,
-                            "footway_length": 377676.0,
-                            "sidewalk_length": 285486.6,
+                            "footway_length": 377676.9,
+                            "sidewalk_length": 285487.5,
                             "footway_ratio": 2.7744,
                             "sidewalk_ratio": 2.0972,
                             "surface_ratio": 0.7537,
@@ -1210,12 +1210,12 @@
                             "sidewalk_length": 243857.0,
                             "footway_ratio": 2.1457,
                             "sidewalk_ratio": 1.5909,
-                            "surface_ratio": 0.656,
+                            "surface_ratio": 0.6562,
                             "smoothness_ratio": 0.1952,
                             "width_ratio": 0.0025,
-                            "tactile_paving_ratio": 0.3069,
+                            "tactile_paving_ratio": 0.3071,
                             "wheelchair_ratio": 0.0041,
-                            "kerb_ratio": 0.9042
+                            "kerb_ratio": 0.9043
                         }
                     ]
                 },
@@ -3082,8 +3082,8 @@
                         {
                             "timestamp": "2026-12-12",
                             "road_length": 34644.5,
-                            "footway_length": 86934.1,
-                            "sidewalk_length": 68412.3,
+                            "footway_length": 86935.0,
+                            "sidewalk_length": 68413.2,
                             "footway_ratio": 2.5093,
                             "sidewalk_ratio": 1.9747,
                             "surface_ratio": 0.7351,
@@ -3342,14 +3342,14 @@
                         {
                             "timestamp": "2026-12-12",
                             "road_length": 38542.7,
-                            "footway_length": 99635.5,
-                            "sidewalk_length": 81807.9,
-                            "footway_ratio": 2.5851,
-                            "sidewalk_ratio": 2.1225,
-                            "surface_ratio": 0.807,
-                            "smoothness_ratio": 0.419,
+                            "footway_length": 99633.1,
+                            "sidewalk_length": 81804.6,
+                            "footway_ratio": 2.585,
+                            "sidewalk_ratio": 2.1224,
+                            "surface_ratio": 0.8073,
+                            "smoothness_ratio": 0.4205,
                             "width_ratio": 0.0103,
-                            "tactile_paving_ratio": 0.3233,
+                            "tactile_paving_ratio": 0.3234,
                             "wheelchair_ratio": 0.0033,
                             "kerb_ratio": 0.9718
                         }
@@ -3762,12 +3762,12 @@
                             "sidewalk_length": 74260.6,
                             "footway_ratio": 2.4264,
                             "sidewalk_ratio": 1.8984,
-                            "surface_ratio": 0.7208,
+                            "surface_ratio": 0.7217,
                             "smoothness_ratio": 0.2945,
                             "width_ratio": 0.0018,
-                            "tactile_paving_ratio": 0.2976,
+                            "tactile_paving_ratio": 0.2983,
                             "wheelchair_ratio": 0.0041,
-                            "kerb_ratio": 0.9649
+                            "kerb_ratio": 0.965
                         }
                     ]
                 },
@@ -10210,10 +10210,10 @@
                         {
                             "timestamp": "2026-12-12",
                             "road_length": 10452.1,
-                            "footway_length": 25462.1,
-                            "sidewalk_length": 22385.8,
-                            "footway_ratio": 2.4361,
-                            "sidewalk_ratio": 2.1417,
+                            "footway_length": 25463.0,
+                            "sidewalk_length": 22386.7,
+                            "footway_ratio": 2.4362,
+                            "sidewalk_ratio": 2.1418,
                             "surface_ratio": 0.8028,
                             "smoothness_ratio": 0.2823,
                             "width_ratio": 0.0086,
@@ -11354,14 +11354,14 @@
                         {
                             "timestamp": "2026-12-12",
                             "road_length": 7410.9,
-                            "footway_length": 20325.7,
-                            "sidewalk_length": 16098.0,
-                            "footway_ratio": 2.7427,
-                            "sidewalk_ratio": 2.1722,
-                            "surface_ratio": 0.9368,
-                            "smoothness_ratio": 0.4875,
+                            "footway_length": 20323.3,
+                            "sidewalk_length": 16094.7,
+                            "footway_ratio": 2.7424,
+                            "sidewalk_ratio": 2.1718,
+                            "surface_ratio": 0.9383,
+                            "smoothness_ratio": 0.495,
                             "width_ratio": 0.0083,
-                            "tactile_paving_ratio": 0.2345,
+                            "tactile_paving_ratio": 0.2348,
                             "wheelchair_ratio": 0.0108,
                             "kerb_ratio": 1.0
                         }
@@ -12190,12 +12190,12 @@
                             "sidewalk_length": 20394.5,
                             "footway_ratio": 2.0981,
                             "sidewalk_ratio": 1.9508,
-                            "surface_ratio": 0.7426,
+                            "surface_ratio": 0.7465,
                             "smoothness_ratio": 0.1525,
                             "width_ratio": 0.002,
-                            "tactile_paving_ratio": 0.3022,
-                            "wheelchair_ratio": 0.0069,
-                            "kerb_ratio": 0.8834
+                            "tactile_paving_ratio": 0.3055,
+                            "wheelchair_ratio": 0.0068,
+                            "kerb_ratio": 0.8844
                         }
                     ]
                 },
@@ -35642,10 +35642,10 @@
                         {
                             "timestamp": "2026-12-12",
                             "road_length": 2154.6,
-                            "footway_length": 7023.1,
-                            "sidewalk_length": 5308.8,
-                            "footway_ratio": 3.2596,
-                            "sidewalk_ratio": 2.464,
+                            "footway_length": 7024.0,
+                            "sidewalk_length": 5309.7,
+                            "footway_ratio": 3.26,
+                            "sidewalk_ratio": 2.4644,
                             "surface_ratio": 0.6606,
                             "smoothness_ratio": 0.208,
                             "width_ratio": 0.0031,
@@ -40374,14 +40374,14 @@
                         {
                             "timestamp": "2026-12-12",
                             "road_length": 2289.9,
-                            "footway_length": 4854.7,
-                            "sidewalk_length": 3802.6,
-                            "footway_ratio": 2.1201,
-                            "sidewalk_ratio": 1.6606,
-                            "surface_ratio": 0.8839,
-                            "smoothness_ratio": 0.5097,
+                            "footway_length": 4852.3,
+                            "sidewalk_length": 3799.3,
+                            "footway_ratio": 2.119,
+                            "sidewalk_ratio": 1.6592,
+                            "surface_ratio": 0.8896,
+                            "smoothness_ratio": 0.526,
                             "width_ratio": 0.0065,
-                            "tactile_paving_ratio": 0.2573,
+                            "tactile_paving_ratio": 0.2585,
                             "wheelchair_ratio": 0.0146,
                             "kerb_ratio": 1.0
                         }
@@ -40431,7 +40431,7 @@
                             "footway_ratio": 2.8905,
                             "sidewalk_ratio": 2.4584,
                             "surface_ratio": 0.9848,
-                            "smoothness_ratio": 0.6439,
+                            "smoothness_ratio": 0.6591,
                             "width_ratio": 0.0152,
                             "tactile_paving_ratio": 0.2,
                             "wheelchair_ratio": 0.0312,
@@ -42042,12 +42042,12 @@
                             "sidewalk_length": 5172.5,
                             "footway_ratio": 2.1754,
                             "sidewalk_ratio": 1.9889,
-                            "surface_ratio": 0.7135,
+                            "surface_ratio": 0.7251,
                             "smoothness_ratio": 0.1579,
                             "width_ratio": 0.0058,
-                            "tactile_paving_ratio": 0.3214,
-                            "wheelchair_ratio": 0.0119,
-                            "kerb_ratio": 0.8889
+                            "tactile_paving_ratio": 0.3307,
+                            "wheelchair_ratio": 0.0118,
+                            "kerb_ratio": 0.8916
                         }
                     ]
                 },
@@ -128778,10 +128778,10 @@
                         {
                             "timestamp": "2026-12-12",
                             "road_length": 250.6,
-                            "footway_length": 2601.7,
+                            "footway_length": 2601.6,
                             "sidewalk_length": 1047.5,
-                            "footway_ratio": 10.3829,
-                            "sidewalk_ratio": 4.1805,
+                            "footway_ratio": 10.3827,
+                            "sidewalk_ratio": 4.1802,
                             "surface_ratio": 0.5749,
                             "smoothness_ratio": 0.058,
                             "width_ratio": 0.0,
@@ -131326,10 +131326,10 @@
                         {
                             "timestamp": "2026-12-12",
                             "road_length": 657.7,
-                            "footway_length": 1241.6,
-                            "sidewalk_length": 1230.3,
-                            "footway_ratio": 1.8878,
-                            "sidewalk_ratio": 1.8707,
+                            "footway_length": 1242.5,
+                            "sidewalk_length": 1231.2,
+                            "footway_ratio": 1.8892,
+                            "sidewalk_ratio": 1.8721,
                             "surface_ratio": 0.7436,
                             "smoothness_ratio": 0.6154,
                             "width_ratio": 0.0,
@@ -147862,12 +147862,12 @@
                         {
                             "timestamp": "2026-12-12",
                             "road_length": 327.1,
-                            "footway_length": 1034.5,
+                            "footway_length": 1034.4,
                             "sidewalk_length": 549.8,
-                            "footway_ratio": 3.1625,
+                            "footway_ratio": 3.1622,
                             "sidewalk_ratio": 1.6809,
                             "surface_ratio": 0.8545,
-                            "smoothness_ratio": 0.2364,
+                            "smoothness_ratio": 0.2727,
                             "width_ratio": 0.0,
                             "tactile_paving_ratio": 0.1,
                             "wheelchair_ratio": 0.0167,
@@ -147971,7 +147971,7 @@
                             "footway_ratio": 3.1983,
                             "sidewalk_ratio": 2.426,
                             "surface_ratio": 1.0,
-                            "smoothness_ratio": 0.5294,
+                            "smoothness_ratio": 0.5588,
                             "width_ratio": 0.0,
                             "tactile_paving_ratio": 0.1905,
                             "wheelchair_ratio": 0.0,
@@ -150358,15 +150358,15 @@
                         {
                             "timestamp": "2026-12-12",
                             "road_length": 644.1,
-                            "footway_length": 1157.2,
-                            "sidewalk_length": 1050.8,
-                            "footway_ratio": 1.7967,
-                            "sidewalk_ratio": 1.6315,
-                            "surface_ratio": 0.8409,
-                            "smoothness_ratio": 0.5909,
+                            "footway_length": 1154.9,
+                            "sidewalk_length": 1047.6,
+                            "footway_ratio": 1.7932,
+                            "sidewalk_ratio": 1.6265,
+                            "surface_ratio": 0.8605,
+                            "smoothness_ratio": 0.6512,
                             "width_ratio": 0.0,
-                            "tactile_paving_ratio": 0.2321,
-                            "wheelchair_ratio": 0.0179,
+                            "tactile_paving_ratio": 0.2364,
+                            "wheelchair_ratio": 0.0182,
                             "kerb_ratio": 1.0
                         }
                     ]
@@ -150467,7 +150467,7 @@
                             "footway_ratio": 2.7421,
                             "sidewalk_ratio": 2.7256,
                             "surface_ratio": 0.9756,
-                            "smoothness_ratio": 0.9024,
+                            "smoothness_ratio": 0.9268,
                             "width_ratio": 0.0,
                             "tactile_paving_ratio": 0.2642,
                             "wheelchair_ratio": 0.0,
@@ -156030,12 +156030,12 @@
                             "sidewalk_length": 1346.6,
                             "footway_ratio": 2.278,
                             "sidewalk_ratio": 1.8751,
-                            "surface_ratio": 0.6912,
+                            "surface_ratio": 0.7206,
                             "smoothness_ratio": 0.1471,
                             "width_ratio": 0.0147,
-                            "tactile_paving_ratio": 0.2903,
+                            "tactile_paving_ratio": 0.3158,
                             "wheelchair_ratio": 0.0,
-                            "kerb_ratio": 0.84
+                            "kerb_ratio": 0.8519
                         }
                     ]
                 },

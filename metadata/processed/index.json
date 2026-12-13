@@ -70,16 +70,16 @@
     "geometry": "https://opensidewalkmap.github.io/paris/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-13T00:01:22+00:00",
+    "updated": "2026-12-13T21:04:08+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-11T21:21:20Z",
+      "Data Fetching": "2026-12-12T21:21:21Z",
       "Versioning Data": "2026-12-06T18:19:41Z",
-      "Data Pre-Processing": "2026-12-12T23:29:45Z",
-      "Data Quality Tool": "2026-12-12T23:55:14Z",
-      "Completeness Analysis": "2026-12-13T00:00:53Z",
-      "Statistical Charts": "2026-12-13T00:01:22Z",
+      "Data Pre-Processing": "2026-12-13T20:53:34Z",
+      "Data Quality Tool": "2026-12-13T21:03:05Z",
+      "Completeness Analysis": "2026-12-13T21:03:50Z",
+      "Statistical Charts": "2026-12-13T21:04:08Z",
       "OSWM Codebase Revision": "35fe15b84b47bcaf8c306c1876087edf5f453aad",
-      "Pipeline Success": "2026-12-11T01:52:13Z",
+      "Pipeline Success": "2026-12-13T00:59:32Z",
       "Wiki check for keys": "2026-12-06T18:30:56Z"
     }
   },
@@ -102,11 +102,11 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-13T00:01:22+00:00",
+    "generated_at": "2026-12-13T21:04:08+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
-      "commit": "35fe15b84b47bcaf8c306c1876087edf5f453aad",
-      "commit_date": "2026-12-09T19:30:24-03:00"
+      "commit": "c0b0fbeb6ad6478bd73335cfd82d0297346d169b",
+      "commit_date": "2026-12-13T12:31:45-03:00"
     },
     "source_root": "data",
     "deterministic": true
@@ -118,10 +118,10 @@
       "metadata": "https://opensidewalkmap.github.io/paris/metadata/processed/crossings.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 1512214,
+      "byte_size": 1512638,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "625917d63e6de119bbb51dba3fd9f5342db37803f74755b37005aea6d0afe0a7"
+        "value": "310bf506ebd8138b3c5682e3dd47e104d9480764c62fa20d559e1135d4ccf6ef"
       }
     },
     {
@@ -130,10 +130,10 @@
       "metadata": "https://opensidewalkmap.github.io/paris/metadata/processed/kerbs.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 1163722,
+      "byte_size": 1163933,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "0c82e390dda38b3816d51819fc0a5b581389f179eeababff89a51cf23f98e557"
+        "value": "3028b1fe1d366a70e5ac2a9696d016d416f4c036adf7465429d0207e704e3424"
       }
     },
     {
@@ -142,10 +142,10 @@
       "metadata": "https://opensidewalkmap.github.io/paris/metadata/processed/other_footways.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 4242119,
+      "byte_size": 4242187,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "e0b270601f364f3e5dd507ec7043e0ab6476c38e4821ed353826f0df5338e7c0"
+        "value": "261a519ce1170665bdc8276358feeaa435caf7fd663f4b567b6a6dc0a8d5d127"
       }
     },
     {
@@ -154,10 +154,10 @@
       "metadata": "https://opensidewalkmap.github.io/paris/metadata/processed/roads_for_completeness.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 2191357,
+      "byte_size": 2191803,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "60d900e3dbbd3f82b3f49c1cf8a69b7db471a2a96d0ae3e6490d21ecf11c9967"
+        "value": "c7bf9ee50c9ef6ce88ecf89a0dd67f6b321f4f1eceaeb1a9590ca71e093457ef"
       }
     },
     {
@@ -166,10 +166,10 @@
       "metadata": "https://opensidewalkmap.github.io/paris/metadata/processed/roads_for_completeness.parquet.source.json.metadata.json",
       "media_type": "application/json",
       "format": "JSON",
-      "byte_size": 30,
+      "byte_size": 332,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "045b844b8f88f94a269487bd29e4b3cba24ac5fd3639c7bf1018468e4b81f96e"
+        "value": "6f19202f0e1fa21bb9e3eba2eaed69cd6066c7964d8af05c611090485dc57565"
       }
     },
     {
@@ -178,10 +178,10 @@
       "metadata": "https://opensidewalkmap.github.io/paris/metadata/processed/sidewalks.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 3148845,
+      "byte_size": 3148529,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "4809c2202cfd25243c56124303abd04d3321793e754b5bd6d2a54e4c9ca10ea4"
+        "value": "ce17abc9e5d700c1c1ca2e0be8231506a99cfbc19355eaa19d9a16d3b5ecbfac"
       }
     }
   ],

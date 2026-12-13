@@ -1,6 +1,6 @@
 {
     "schema_version": 1,
-    "checked_at": "2026-12-13T00:59:32Z",
+    "checked_at": "2026-12-13T21:22:36Z",
     "needs_update": false,
     "layers": {
         "sidewalks": false,
@@ -8,5 +8,5 @@
         "kerbs": false,
         "other_footways": false
     },
-    "source": "successful_pipeline_refresh"
+    "source": "geofabrik_city_replication"
 }
