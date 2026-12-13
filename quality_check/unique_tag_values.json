@@ -1614,10 +1614,6 @@
             "residential",
             "construction"
         ],
-        "traffic_signals": [
-            "signal",
-            "traffic_lights"
-        ],
         "barrier": [
             "kerb"
         ],
@@ -1720,6 +1716,10 @@
             "BDOrtho IGN 2024;survey",
             "BDOrtho IGN 2024",
             "cadastre-dgi-fr source : Direction Générale des Impôts - Cadastre. Mise à jour : 2013"
+        ],
+        "traffic_signals": [
+            "signal",
+            "traffic_lights"
         ],
         "crossing:signals": [
             "yes",
@@ -3683,7 +3683,6 @@
             "Port de la Tournelle",
             "Allée Brongniart",
             "Rue Robert Houdin",
-            "Villa Étex",
             "Rue Charles Robin",
             "Rue Saint-Maur",
             "Place de la Réunion",

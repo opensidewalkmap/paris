@@ -410,6 +410,7 @@ osm_id,feat_type,key,value,commentary
 689178412,node,crossing,marked,"It's inappropriate for Kerbs, it's for crossings"
 689347003,node,crossing,traffic_signals,"It's inappropriate for Kerbs, it's for crossings"
 693535746,node,crossing,uncontrolled,"It's inappropriate for Kerbs, it's for crossings"
+693550587,node,crossing,uncontrolled,"It's inappropriate for Kerbs, it's for crossings"
 693647624,node,crossing,traffic_signals,"It's inappropriate for Kerbs, it's for crossings"
 693661166,node,crossing,traffic_signals,"It's inappropriate for Kerbs, it's for crossings"
 695453535,node,crossing,uncontrolled,"It's inappropriate for Kerbs, it's for crossings"

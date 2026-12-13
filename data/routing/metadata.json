@@ -1,7 +1,7 @@
 {
   "analytical_network": {
-    "byte_size": 8607248,
-    "feature_count": 101138,
+    "byte_size": 8606480,
+    "feature_count": 101136,
     "filename": "network.parquet",
     "format": "GeoParquet"
   },
@@ -12,13 +12,13 @@
       2.4697972,
       48.9027064
     ],
-    "byte_size": 19716736,
-    "cell_membership_count": 341353,
-    "directed_edge_count": 553848,
+    "byte_size": 19717196,
+    "cell_membership_count": 341358,
+    "directed_edge_count": 553858,
     "filename": "network.oswmg",
     "grid_cols": 206,
     "grid_rows": 113,
-    "node_count": 248283,
+    "node_count": 248293,
     "profile_count": 4,
     "profile_order": [
       "distance",
@@ -27,52 +27,52 @@
       "elderly"
     ],
     "schema_version": 2,
-    "segment_count": 276924,
-    "sha256": "80c0bc3c38dbb18d5fd98597980f6336798e8dc156ea83b79212a51128cd914f",
+    "segment_count": 276929,
+    "sha256": "e8bf6633a759fecc16add560818f83268891ffbe9c8213cd26704a1b175cb8d9",
     "spatial_index": "uniform_grid",
     "topology_tolerance": 1e-05
   },
   "edge_kind_counts": {
-    "crossing": 22646,
+    "crossing": 22645,
     "footway": 25139,
-    "sidewalk": 47433,
+    "sidewalk": 47432,
     "stairs": 5920
   },
   "elevation_provider_fingerprint": "a4a4bc7ab35d623e",
-  "feature_count": 101138,
-  "generated_at": "2026-12-11T01:17:02.380561+00:00",
+  "feature_count": 101136,
+  "generated_at": "2026-12-13T00:15:04.391476+00:00",
   "profile_audit": {
     "blind": {
       "grade_bands": {
         "0": 1,
         "1-19": 2787,
-        "20-39": 6043,
-        "40-59": 50929,
-        "60-79": 32043,
-        "80-100": 9335
+        "20-39": 6036,
+        "40-59": 50918,
+        "60-79": 32060,
+        "80-100": 9334
       },
       "maximum_grade": 100,
-      "mean_grade": 56.28,
+      "mean_grade": 56.29,
       "minimum_grade": 0,
       "most_common_limiting_factors": {
         "barrier": 1,
         "crossing": 1035,
         "incline": 16210,
-        "kerb_detectability": 1840,
-        "lighting": 2858,
-        "smoothness": 33130,
-        "surface": 25287,
-        "tactile_paving": 8585,
-        "width": 12192
+        "kerb_detectability": 1841,
+        "lighting": 2857,
+        "smoothness": 33175,
+        "surface": 25248,
+        "tactile_paving": 8578,
+        "width": 12191
       }
     },
     "elderly": {
       "grade_bands": {
         "0": 1,
-        "1-19": 16965,
-        "20-39": 13507,
-        "40-59": 56519,
-        "60-79": 14091,
+        "1-19": 16966,
+        "20-39": 13505,
+        "40-59": 56517,
+        "60-79": 14092,
         "80-100": 55
       },
       "maximum_grade": 85,
@@ -82,34 +82,34 @@
         "barrier": 1,
         "cross_slope": 63,
         "crossing": 426,
-        "incline": 26949,
-        "kerb": 4044,
+        "incline": 26947,
+        "kerb": 4040,
         "lighting": 9,
-        "smoothness": 30945,
-        "surface": 25269,
+        "smoothness": 30989,
+        "surface": 25229,
         "width": 13432
       }
     },
     "wheelchair": {
       "grade_bands": {
-        "0": 6294,
-        "1-19": 10935,
-        "20-39": 13499,
+        "0": 6295,
+        "1-19": 10934,
+        "20-39": 13496,
         "40-59": 68233,
-        "60-79": 2177,
+        "60-79": 2178,
         "80-100": 0
       },
       "maximum_grade": 75,
-      "mean_grade": 38.99,
+      "mean_grade": 39.0,
       "minimum_grade": 0,
       "most_common_limiting_factors": {
         "barrier": 5958,
         "cross_slope": 76,
         "crossing": 370,
-        "incline": 24870,
-        "kerb": 4162,
-        "smoothness": 29043,
-        "surface": 23246,
+        "incline": 24868,
+        "kerb": 4158,
+        "smoothness": 29081,
+        "surface": 23212,
         "width": 13413
       }
     }
@@ -118,7 +118,7 @@
   "ruleset_version": "1.2.0",
   "schema_version": 1,
   "slope_source_counts": {
-    "copernicus_glo30": 100734,
+    "copernicus_glo30": 100732,
     "copernicus_glo90": 351,
     "direct_osm_numeric": 53
   },

@@ -238,7 +238,6 @@
     ],
     "kerbs": [
         "highway",
-        "traffic_signals",
         "barrier",
         "bicycle",
         "foot",
@@ -246,6 +245,7 @@
         "crossing",
         "crossing:markings",
         "source",
+        "traffic_signals",
         "crossing:signals",
         "tactile_paving",
         "kerb",

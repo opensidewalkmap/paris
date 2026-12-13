@@ -7,6 +7,7 @@ osm_id,feat_type,key,value,commentary
 245225138,node,tactile_paving,incorrect,"unlisted at accepted/known values, probably wrong/misspelled"
 246264818,node,tactile_paving,no;yes,"unlisted at accepted/known values, probably wrong/misspelled"
 418608965,node,tactile_paving,yes;no,"unlisted at accepted/known values, probably wrong/misspelled"
+693550587,node,tactile_paving,incorrect,"unlisted at accepted/known values, probably wrong/misspelled"
 697868073,node,tactile_paving,partial,"unlisted at accepted/known values, probably wrong/misspelled"
 699193845,node,tactile_paving,partial,"unlisted at accepted/known values, probably wrong/misspelled"
 778538202,node,tactile_paving,yes;no,"unlisted at accepted/known values, probably wrong/misspelled"
