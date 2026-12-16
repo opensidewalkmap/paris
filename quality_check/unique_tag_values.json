@@ -1112,7 +1112,6 @@
             "Coulée Verte René-Dumont",
             "Rue Valéry Larbaud",
             "Rue Fernand Braudel",
-            "Rue de Chambertin",
             "Rue Ferdinand de Béhagle",
             "Rue Marie Laurencin",
             "Rue Pelée",
@@ -1210,7 +1209,6 @@
             "Q2715616",
             "Q135640",
             "Q185105",
-            "Q384200",
             "Q927879",
             "Q754718",
             "Q3068675",
@@ -8754,6 +8752,7 @@
         "vehicle": [
             "no",
             "emergency",
+            "destination",
             "yes"
         ],
         "height": [
@@ -9670,7 +9669,7 @@
             "no @ (Mo-Fr 08:15-9:00)",
             "no@Mo-Su 12:00-22:00",
             "no @ (Th-Mo 22:00-6:00)",
-            "delivery @ (00:00-10:00 13:00-16:00)",
+            "destination @ (Mo-Fr 17:00-22:00; Sa-Su 12:00-22:00)",
             "destination @ (Mo-Fr 17:00-22:00;Sa-Su 12:00-22:00)",
             "no @ (10:00-12:30)",
             "destination @ (Oct-Mar Su,PH 10:00-18:00; Apr-Sep Su,PH 10:00-20:00; Jul 23-Aug 21 Sa 14:00-20:00)",

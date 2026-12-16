@@ -34,14 +34,14 @@
   ],
   "spatial": null,
   "temporal": {
-    "updated": "2026-12-13T23:53:51+00:00",
+    "updated": "2026-12-16T03:24:25+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-12T21:21:21Z",
+      "Data Fetching": "2026-12-15T21:21:14Z",
       "Versioning Data": "2026-12-13T23:41:55Z",
-      "Data Pre-Processing": "2026-12-13T23:42:17Z",
-      "Data Quality Tool": "2026-12-13T23:43:02Z",
-      "Completeness Analysis": "2026-12-13T21:03:50Z",
-      "Statistical Charts": "2026-12-13T23:43:15Z",
+      "Data Pre-Processing": "2026-12-16T03:10:05Z",
+      "Data Quality Tool": "2026-12-16T03:22:52Z",
+      "Completeness Analysis": "2026-12-16T03:24:02Z",
+      "Statistical Charts": "2026-12-16T03:24:25Z",
       "OSWM Codebase Revision": "c0b0fbeb6ad6478bd73335cfd82d0297346d169b",
       "Pipeline Success": "2026-12-13T21:22:36Z",
       "Wiki check for keys": "2026-12-13T23:53:51Z"
@@ -67,7 +67,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-13T23:53:51+00:00",
+    "generated_at": "2026-12-16T03:24:25+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "c0b0fbeb6ad6478bd73335cfd82d0297346d169b",
@@ -82,10 +82,10 @@
     "download_url": "https://opensidewalkmap.github.io/paris/data/routing/slope_cache.json",
     "media_type": "application/json",
     "format": "JSON",
-    "byte_size": 18024672,
+    "byte_size": 18025603,
     "checksum": {
       "algorithm": "SHA-256",
-      "value": "39283939280a84f06d5c41ff8ddb3a0d9cbb59e1ecde3b58955fc8578d1f1b16"
+      "value": "f2213e35592ef829bd9dcc041f293c37406b944397937d1b5aa55f63d8738249"
     }
   },
   "links": [

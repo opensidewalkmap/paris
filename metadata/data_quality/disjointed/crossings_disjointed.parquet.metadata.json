@@ -70,14 +70,14 @@
     "geometry": "https://opensidewalkmap.github.io/paris/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-13T23:53:51+00:00",
+    "updated": "2026-12-16T03:24:25+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-12T21:21:21Z",
+      "Data Fetching": "2026-12-15T21:21:14Z",
       "Versioning Data": "2026-12-13T23:41:55Z",
-      "Data Pre-Processing": "2026-12-13T23:42:17Z",
-      "Data Quality Tool": "2026-12-13T23:43:02Z",
-      "Completeness Analysis": "2026-12-13T21:03:50Z",
-      "Statistical Charts": "2026-12-13T23:43:15Z",
+      "Data Pre-Processing": "2026-12-16T03:10:05Z",
+      "Data Quality Tool": "2026-12-16T03:22:52Z",
+      "Completeness Analysis": "2026-12-16T03:24:02Z",
+      "Statistical Charts": "2026-12-16T03:24:25Z",
       "OSWM Codebase Revision": "c0b0fbeb6ad6478bd73335cfd82d0297346d169b",
       "Pipeline Success": "2026-12-13T21:22:36Z",
       "Wiki check for keys": "2026-12-13T23:53:51Z"
@@ -103,7 +103,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-13T23:53:51+00:00",
+    "generated_at": "2026-12-16T03:24:25+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "c0b0fbeb6ad6478bd73335cfd82d0297346d169b",
@@ -118,10 +118,10 @@
     "download_url": "https://opensidewalkmap.github.io/paris/data/data_quality/disjointed/crossings_disjointed.parquet",
     "media_type": "application/vnd.apache.parquet",
     "format": "GeoParquet",
-    "byte_size": 30062,
+    "byte_size": 30063,
     "checksum": {
       "algorithm": "SHA-256",
-      "value": "5a335b9f8695ef2c0b8f759ef66e64d5249f383a3f5665dbf7318729b64add97"
+      "value": "4690cb1babbc22698a4575f2c1ab0be5a3277573c617838e01076041ca5d50f7"
     }
   },
   "links": [
