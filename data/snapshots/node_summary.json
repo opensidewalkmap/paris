@@ -1,7 +1,7 @@
 {
     "schema_version": 1,
     "node_name": "Paris, France",
-    "generated_at": "2026-12-16T03:22:04.810568+00:00",
+    "generated_at": "2026-12-16T18:24:04.305519+00:00",
     "themes": {
         "footway_categories": {
             "kind": "categorical",
