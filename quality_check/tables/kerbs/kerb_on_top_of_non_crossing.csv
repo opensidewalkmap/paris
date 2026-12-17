@@ -1034,6 +1034,8 @@ osm_id,feat_type,key,value,commentary
 11039996508,node,not appliable,not appliable,this kerb does not intersect any crossing geometry.
 11039996550,node,not appliable,not appliable,this kerb does not intersect any crossing geometry.
 11042019344,node,not appliable,not appliable,this kerb does not intersect any crossing geometry.
+11042032160,node,not appliable,not appliable,this kerb does not intersect any crossing geometry.
+11042032161,node,not appliable,not appliable,this kerb does not intersect any crossing geometry.
 11042223876,node,not appliable,not appliable,this kerb does not intersect any crossing geometry.
 11042458636,node,not appliable,not appliable,this kerb does not intersect any crossing geometry.
 11042473155,node,not appliable,not appliable,this kerb does not intersect any crossing geometry.
@@ -1044,6 +1046,7 @@ osm_id,feat_type,key,value,commentary
 11052949949,node,not appliable,not appliable,this kerb does not intersect any crossing geometry.
 11052949951,node,not appliable,not appliable,this kerb does not intersect any crossing geometry.
 11052949956,node,not appliable,not appliable,this kerb does not intersect any crossing geometry.
+11056219138,node,not appliable,not appliable,this kerb does not intersect any crossing geometry.
 11056563975,node,not appliable,not appliable,this kerb does not intersect any crossing geometry.
 11065191210,node,not appliable,not appliable,this kerb does not intersect any crossing geometry.
 11065191211,node,not appliable,not appliable,this kerb does not intersect any crossing geometry.
