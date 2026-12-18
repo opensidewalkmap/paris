@@ -70,16 +70,16 @@
     "geometry": "https://opensidewalkmap.github.io/paris/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-17T14:51:13+00:00",
+    "updated": "2026-12-18T14:31:15+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-16T21:21:18Z",
+      "Data Fetching": "2026-12-17T21:20:51Z",
       "Versioning Data": "2026-12-13T23:41:55Z",
-      "Data Pre-Processing": "2026-12-17T14:37:31Z",
-      "Data Quality Tool": "2026-12-17T14:49:53Z",
-      "Completeness Analysis": "2026-12-17T14:50:52Z",
-      "Statistical Charts": "2026-12-17T14:51:13Z",
+      "Data Pre-Processing": "2026-12-18T14:18:18Z",
+      "Data Quality Tool": "2026-12-18T14:30:00Z",
+      "Completeness Analysis": "2026-12-18T14:30:55Z",
+      "Statistical Charts": "2026-12-18T14:31:15Z",
       "OSWM Codebase Revision": "07efd47c418dbe92902348fe7d9a683549ca9dd0",
-      "Pipeline Success": "2026-12-16T18:41:14Z",
+      "Pipeline Success": "2026-12-17T15:16:22Z",
       "Wiki check for keys": "2026-12-13T23:53:51Z"
     }
   },
@@ -103,7 +103,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-17T14:51:13+00:00",
+    "generated_at": "2026-12-18T14:31:15+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "07efd47c418dbe92902348fe7d9a683549ca9dd0",
@@ -122,7 +122,7 @@
       "byte_size": 3097,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "9e302cd6dbd54de5e16081e12665a96dc5f64b6eb89e245a18793caefde1c215"
+        "value": "d90e4c0b0744d1de0b96fcf3de6f95b95bb758144c56483781f675f2d7a2aedb"
       }
     },
     {
@@ -131,10 +131,10 @@
       "metadata": "https://opensidewalkmap.github.io/paris/metadata/routing/network.oswmg.metadata.json",
       "media_type": "application/octet-stream",
       "format": "OSWM Binary Graph",
-      "byte_size": 19733192,
+      "byte_size": 19733552,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "27e1c876d4759f0b496126a081397519eeec075d5af64c8505118ca0663f124a"
+        "value": "183cbf07c31a8fa79010db92b0c4acdfc57cc548fe731162a3be9a271c85071f"
       }
     },
     {
@@ -143,10 +143,10 @@
       "metadata": "https://opensidewalkmap.github.io/paris/metadata/routing/network.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 8610943,
+      "byte_size": 8611231,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "1daf5b7012490b8926397298df202a83751372a724b70da6c8f03e3029b0b1a8"
+        "value": "3ccaf4a7fd6e568b43d132ccf55220ab6ffa181c5c9829b66f0df0a9479ac484"
       }
     },
     {
@@ -155,10 +155,10 @@
       "metadata": "https://opensidewalkmap.github.io/paris/metadata/routing/network.pmtiles.metadata.json",
       "media_type": "application/vnd.pmtiles",
       "format": "PMTiles",
-      "byte_size": 32249367,
+      "byte_size": 32249560,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "81e2637d2fe3fc219eefde839d13a0640ee25dc12f2a1c34dd1eb6ef8330b1d7"
+        "value": "0678f73407a75e8a840881c26b15b841ea6e6d97b50581ee97d407f46744de64"
       }
     },
     {
@@ -170,7 +170,7 @@
       "byte_size": 3923,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "17de5f068bfc1a0fa6524a94f951e6eba2b65529ff9c552f22e96fbeb188539b"
+        "value": "0979d3821112498c1b57c4dc312dd591d9efd7b92ce98e2804f432821c0ed32f"
       }
     },
     {
@@ -182,7 +182,7 @@
       "byte_size": 18031751,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "f0b76a43a155187cc7f735aab2616e7242e1b854588f4d5d07fa93bc89862cf1"
+        "value": "030a66cf30d498875b7046d8d8430add444473224a914c8ae8bfdf7f0100e917"
       }
     },
     {
@@ -194,7 +194,7 @@
       "byte_size": 220,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "f33fbba3a47085674772f93dda592b79a3717ec1caf7e17d26d8313e8963fcea"
+        "value": "ee5534c72c126d1b750f334eca25bf9de2a90ec6e79173dee7e36ec479654fc2"
       }
     }
   ],

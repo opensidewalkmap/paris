@@ -1,8 +1,8 @@
 {
     "provider": "geofabrik_city_replication",
     "source_url": "https://download.geofabrik.de/europe/france/ile-de-france/updates",
-    "sequence": 5000,
-    "sha256": "619aa09643e1d67fe5c77d5fd8845d3446d918ac206b677067a79538085072c2",
-    "snapshot_timestamp": "2026-12-16T21:21:18Z",
-    "acquired_at": "2026-12-17T14:37:02Z"
+    "sequence": 5001,
+    "sha256": "1e8302cfe1b1cba4abceea6738fb6ecbd050afc464dd291d6191b58247f11dee",
+    "snapshot_timestamp": "2026-12-17T21:20:51Z",
+    "acquired_at": "2026-12-18T14:17:50Z"
 }
