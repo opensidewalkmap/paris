@@ -731,6 +731,7 @@
             "2024-07-10",
             "2023-09-27",
             "2024-07-22",
+            "2026-12-18",
             "2023-08-20",
             "2023-08-02",
             "2025-02-22",
@@ -1525,6 +1526,7 @@
             "2024-09-17",
             "2024-03-13",
             "2024-07-22",
+            "2026-12-18",
             "2021-09-04",
             "2023-09-03",
             "2023-09-07",
@@ -1904,6 +1906,7 @@
             "2023-10-02",
             "2026-04-01",
             "2024-07-22",
+            "2026-12-18",
             "2026-04-08",
             "2024-04-27",
             "2026-12-17",
@@ -2193,6 +2196,7 @@
             "2023-08-15",
             "2024-05-15",
             "2023-09-09",
+            "2026-12-18",
             "2026-03-28",
             "2026-12-17",
             "2024-04-20",
@@ -10569,13 +10573,11 @@
             "2026-04-07",
             "2026-01-04"
         ],
-        "parking:condition:both": [
-            "ticket",
-            "no_parking"
+        "parking:both:authentication:ticket": [
+            "yes"
         ],
-        "parking:lane:both": [
-            "parallel",
-            "no_parking"
+        "parking:both:fee": [
+            "yes"
         ],
         "access:motorcar": [
             "destination"
@@ -10625,6 +10627,10 @@
             "cycling;running"
         ],
         "parking:both:orientation": [
+            "parallel"
+        ],
+        "parking:lane:both": [
+            "no_parking",
             "parallel"
         ],
         "maxheight:signed": [
@@ -10753,10 +10759,6 @@
             "data.gouv.fr:Ministère de la Culture - 08/2011",
             "data.gouv.fr:Ministère de la Culture - 2022-01"
         ],
-        "parking:lane:left:parallel": [
-            "on_street",
-            "street_side"
-        ],
         "cyclestreet": [
             "yes"
         ],
@@ -10849,6 +10851,10 @@
             "http://www.v2asp.paris.fr/commun/v2asp/v2/nomenclature_voies/Voieactu/7573.nom.htm",
             "cadastre"
         ],
+        "parking:lane:left:parallel": [
+            "on_street",
+            "street_side"
+        ],
         "source:bicycle": [
             "aire piétonne; cf. http://www.paris.fr/pratique/deplacements-voirie/la-rue-en-partage/comment-circule-t-on-dans-une-aire-pietonne/rub_10228_stand_134155_port_25784"
         ],
@@ -10882,6 +10888,9 @@
         ],
         "parking:condition:left": [
             "free"
+        ],
+        "parking:condition:both": [
+            "no_parking"
         ],
         "parking:lane:both:parallel": [
             "street_side"
