@@ -346,6 +346,7 @@ osm_id,feat_type,key,value,commentary
 13706956,relation,last_update,9-8-2004,Feature has not been updated in 5 years or more
 13881593,relation,last_update,24-11-2007,Feature has not been updated in 5 years or more
 13882565,relation,last_update,9-8-2004,Feature has not been updated in 5 years or more
+13995647,relation,last_update,9-8-2004,Feature has not been updated in 5 years or more
 14193535,relation,last_update,11-6-2019,Feature has not been updated in 5 years or more
 14193536,relation,last_update,23-4-2020,Feature has not been updated in 5 years or more
 14358328,relation,last_update,6-9-2020,Feature has not been updated in 5 years or more
@@ -406,7 +407,6 @@ osm_id,feat_type,key,value,commentary
 8844729,way,last_update,29-1-2021,Feature has not been updated in 5 years or more
 10406113,way,last_update,25-5-2020,Feature has not been updated in 5 years or more
 10660695,way,last_update,6-1-2019,Feature has not been updated in 5 years or more
-10663991,way,last_update,27-12-2020,Feature has not been updated in 5 years or more
 14348963,way,last_update,15-7-2021,Feature has not been updated in 5 years or more
 14508328,way,last_update,23-11-2017,Feature has not been updated in 5 years or more
 16873399,way,last_update,31-5-2021,Feature has not been updated in 5 years or more
@@ -1598,10 +1598,7 @@ osm_id,feat_type,key,value,commentary
 368416981,way,last_update,18-12-2016,Feature has not been updated in 5 years or more
 369594861,way,last_update,6-6-2021,Feature has not been updated in 5 years or more
 369594863,way,last_update,6-6-2021,Feature has not been updated in 5 years or more
-369594864,way,last_update,12-3-2020,Feature has not been updated in 5 years or more
-369594865,way,last_update,12-3-2020,Feature has not been updated in 5 years or more
 369594869,way,last_update,6-6-2021,Feature has not been updated in 5 years or more
-369594873,way,last_update,12-3-2020,Feature has not been updated in 5 years or more
 369601941,way,last_update,10-7-2016,Feature has not been updated in 5 years or more
 370869414,way,last_update,16-9-2015,Feature has not been updated in 5 years or more
 370869418,way,last_update,16-9-2015,Feature has not been updated in 5 years or more
@@ -3261,8 +3258,6 @@ osm_id,feat_type,key,value,commentary
 755700964,way,last_update,15-12-2019,Feature has not been updated in 5 years or more
 755700965,way,last_update,15-12-2019,Feature has not been updated in 5 years or more
 755700966,way,last_update,15-12-2019,Feature has not been updated in 5 years or more
-755700969,way,last_update,15-12-2019,Feature has not been updated in 5 years or more
-755700971,way,last_update,15-12-2019,Feature has not been updated in 5 years or more
 762886823,way,last_update,13-1-2020,Feature has not been updated in 5 years or more
 763413559,way,last_update,15-1-2020,Feature has not been updated in 5 years or more
 763413561,way,last_update,15-1-2020,Feature has not been updated in 5 years or more

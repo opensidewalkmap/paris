@@ -1,5 +1,6 @@
 {
     "sidewalks": [
+        "check_date:tactile_paving",
         "was:highway",
         "note:fr",
         "kerb:left",
@@ -19,7 +20,9 @@
         "highway:area",
         "est_step_count",
         "note:wheelchair",
-        "check_date:footway:surface"
+        "check_date:footway:surface",
+        "check_date:bench",
+        "check_date:bin"
     ],
     "crossings": [
         "was:highway",
@@ -93,6 +96,8 @@
         "sidewalk:both:bicycle:signed",
         "sidewalk:both:oneway:bicycle",
         "check_date:smoothness",
+        "parking:both:authentication:ticket",
+        "parking:both:fee",
         "access:motorcar",
         "maxspeed:description",
         "ref:arrete",
