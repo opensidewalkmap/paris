@@ -6,7 +6,7 @@
     "stairs": 5920
   },
   "feature_count": 101184,
-  "generated_at": "2026-12-19T14:02:33.632965+00:00",
+  "generated_at": "2026-12-20T14:12:02.931628+00:00",
   "profile_audit": {
     "blind": {
       "most_common_decisive_rules": {
@@ -16,22 +16,22 @@
         "downhill_8_33_to_12_5": 10052,
         "downhill_over_12_5": 15670,
         "flush_without_tactile": 267,
-        "lowered_without_tactile": 2115,
-        "surface_cobble_sett": 2733,
+        "lowered_without_tactile": 2116,
+        "surface_cobble_sett": 2734,
         "surface_gravel": 108,
-        "surface_ground_earth_dirt": 582
+        "surface_ground_earth_dirt": 583
       },
       "severity_counts": {
-        "0": 53323,
-        "1": 12619,
-        "2": 17037,
+        "0": 53324,
+        "1": 12620,
+        "2": 17035,
         "3": 17937,
         "4": 268
       },
       "status_counts": {
-        "hazard_detected": 47861,
-        "insufficient_data": 38805,
-        "no_detected_hazard": 14518
+        "hazard_detected": 47860,
+        "insufficient_data": 38787,
+        "no_detected_hazard": 14537
       }
     },
     "elderly": {
@@ -40,24 +40,24 @@
         "downhill_5_to_8_33": 6333,
         "downhill_8_33_to_12_5": 5365,
         "downhill_over_12_5": 7895,
-        "surface_cobble_sett": 2441,
-        "surface_compacted_fine_gravel": 2143,
-        "surface_ground_earth_dirt": 584,
+        "surface_cobble_sett": 2442,
+        "surface_compacted_fine_gravel": 2146,
+        "surface_ground_earth_dirt": 585,
         "uphill_5_to_8_33": 6376,
         "uphill_8_33_to_12_5": 5630,
         "uphill_over_12_5": 8107
       },
       "severity_counts": {
-        "0": 52259,
-        "1": 2258,
-        "2": 15408,
-        "3": 15257,
+        "0": 52257,
+        "1": 2261,
+        "2": 15410,
+        "3": 15254,
         "4": 16002
       },
       "status_counts": {
-        "hazard_detected": 48925,
-        "insufficient_data": 37327,
-        "no_detected_hazard": 14932
+        "hazard_detected": 48927,
+        "insufficient_data": 37306,
+        "no_detected_hazard": 14951
       }
     },
     "pedestrian": {
@@ -67,23 +67,23 @@
         "downhill_8_33_to_12_5": 5365,
         "downhill_over_12_5": 7895,
         "kerb_raised": 221,
-        "surface_cobble_sett": 2553,
-        "surface_ground_earth_dirt": 587,
+        "surface_cobble_sett": 2554,
+        "surface_ground_earth_dirt": 588,
         "uphill_5_to_8_33": 6872,
         "uphill_8_33_to_12_5": 5630,
         "uphill_over_12_5": 8106
       },
       "severity_counts": {
-        "0": 54520,
-        "1": 19617,
-        "2": 11045,
+        "0": 54521,
+        "1": 19619,
+        "2": 11042,
         "3": 16001,
         "4": 1
       },
       "status_counts": {
-        "hazard_detected": 46664,
-        "insufficient_data": 39058,
-        "no_detected_hazard": 15462
+        "hazard_detected": 46663,
+        "insufficient_data": 39040,
+        "no_detected_hazard": 15481
       }
     },
     "wheelchair": {
@@ -91,25 +91,25 @@
         "barrier_steps": 5926,
         "downhill_5_to_8_33": 6084,
         "downhill_8_33_to_12_5": 5098,
-        "downhill_over_12_5": 562,
-        "surface_cobble_sett": 2799,
-        "surface_compacted_fine_gravel": 2496,
-        "surface_ground_earth_dirt": 635,
+        "downhill_over_12_5": 563,
+        "surface_cobble_sett": 2800,
+        "surface_compacted_fine_gravel": 2499,
+        "surface_ground_earth_dirt": 636,
         "uphill_5_to_8_33": 6084,
         "uphill_8_33_to_12_5": 5174,
-        "uphill_over_12_5": 15440
+        "uphill_over_12_5": 15439
       },
       "severity_counts": {
-        "0": 52354,
+        "0": 52352,
         "1": 0,
-        "2": 14340,
-        "3": 13482,
-        "4": 21008
+        "2": 14343,
+        "3": 13484,
+        "4": 21005
       },
       "status_counts": {
-        "hazard_detected": 48830,
-        "insufficient_data": 37334,
-        "no_detected_hazard": 15020
+        "hazard_detected": 48832,
+        "insufficient_data": 37313,
+        "no_detected_hazard": 15039
       }
     }
   },

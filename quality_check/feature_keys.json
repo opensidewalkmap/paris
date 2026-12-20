@@ -19,6 +19,7 @@
         "operator",
         "name:etymology:wikidata",
         "horse",
+        "check_date:tactile_paving",
         "motor_vehicle",
         "layer",
         "was:highway",
@@ -44,6 +45,7 @@
         "description",
         "colour",
         "old_name",
+        "check_date:shelter",
         "name:fr",
         "fixme",
         "footway",
@@ -118,7 +120,9 @@
         "kick_scooter",
         "is_sidepath:of",
         "type",
-        "air_conditioning"
+        "air_conditioning",
+        "check_date:bench",
+        "check_date:bin"
     ],
     "crossings": [
         "highway",
