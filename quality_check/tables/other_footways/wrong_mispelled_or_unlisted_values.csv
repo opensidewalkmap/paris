@@ -904,6 +904,8 @@ osm_id,feat_type,key,value,commentary
 1206584157,way,surface,pebblestone,"unlisted at accepted/known values, probably wrong/misspelled"
 1206655684,way,surface,pebblestone,"unlisted at accepted/known values, probably wrong/misspelled"
 1206655685,way,surface,pebblestone,"unlisted at accepted/known values, probably wrong/misspelled"
+1206655692,way,surface,fine_gravel,"unlisted at accepted/known values, probably wrong/misspelled"
+1206655693,way,surface,fine_gravel,"unlisted at accepted/known values, probably wrong/misspelled"
 1208830631,way,surface,stone,"unlisted at accepted/known values, probably wrong/misspelled"
 1208830632,way,surface,stone,"unlisted at accepted/known values, probably wrong/misspelled"
 1210091129,way,tactile_paving,partial,"unlisted at accepted/known values, probably wrong/misspelled"

@@ -704,6 +704,7 @@
         "check_date:smoothness": [
             "2024-07-18",
             "2023-02-12",
+            "2026-12-23",
             "2025-04-20",
             "2024-09-13",
             "2023-08-17",
@@ -728,6 +729,8 @@
         ],
         "check_date:surface": [
             "2021-06-04",
+            "2026-12-20",
+            "2026-12-21",
             "2025-03-16",
             "2026-04-22",
             "2024-12-18",
@@ -735,10 +738,12 @@
             "2023-09-01",
             "2026-12-19",
             "2024-10-16",
+            "2026-12-22",
             "2023-11-11",
             "2023-11-19",
             "2024-07-10",
             "2023-09-27",
+            "2026-12-23",
             "2024-07-22",
             "2026-12-18",
             "2023-08-20",
@@ -1522,6 +1527,9 @@
             "building_passage",
             "yes"
         ],
+        "check_date:smoothness": [
+            "2026-12-23"
+        ],
         "incline": [
             "0%",
             "up"
@@ -1534,13 +1542,17 @@
             "2023-11-03",
             "2023-08-01",
             "2023-10-09",
+            "2026-12-21",
             "2024-03-18",
+            "2026-12-23",
             "2023-02-15",
             "2021-08-19",
             "2026-04-02",
             "2024-09-17",
             "2024-03-13",
+            "2026-12-20",
             "2026-12-19",
+            "2026-12-22",
             "2024-07-22",
             "2026-12-18",
             "2021-09-04",
@@ -1900,6 +1912,9 @@
             "2024-06-13",
             "2026-12-19",
             "2022-04-15",
+            "2026-12-21",
+            "2026-12-22",
+            "2026-12-20",
             "2026-11-07",
             "2023-08-27",
             "2022-09-18",
@@ -1985,11 +2000,13 @@
             "2026-03-08"
         ],
         "check_date:traffic_signals:vibration": [
+            "2026-12-22",
             "2026-12-19",
             "2026-07-16",
             "2026-12-06",
             "2026-08-30",
             "2026-05-26",
+            "2026-12-21",
             "2023-11-21",
             "2026-10-30",
             "2026-06-05",
@@ -2081,6 +2098,8 @@
             "2026-10-30",
             "2026-05-04",
             "2026-05-06",
+            "2026-12-21",
+            "2026-12-22",
             "2025-05-02",
             "2024-11-26",
             "2025-03-11",
@@ -2197,19 +2216,13 @@
             "http://storage7.openstreetcam.org/files/photo/2018/3/22/lth/1152589_cdb35_33.jpg",
             "https://photos.app.goo.gl/Vd32Y1ZfVCsnX8u16"
         ],
-        "panoramax": [
-            "9fcb8902-acf3-4402-8bd7-8b66a9ed392a",
-            "ef4a3d1b-a3e1-4acf-bf1c-0802ae9f4643"
-        ],
-        "visibility": [
-            "good",
-            "intermediate",
-            "bad"
-        ],
         "check_date:kerb": [
+            "2026-12-21",
             "2026-12-19",
+            "2026-12-22",
             "2026-11-07",
             "2023-11-21",
+            "2026-12-20",
             "2023-08-29",
             "2024-08-29",
             "2023-02-18",
@@ -2226,6 +2239,15 @@
             "2024-06-16",
             "2023-09-08",
             "2024-04-24"
+        ],
+        "panoramax": [
+            "9fcb8902-acf3-4402-8bd7-8b66a9ed392a",
+            "ef4a3d1b-a3e1-4acf-bf1c-0802ae9f4643"
+        ],
+        "visibility": [
+            "good",
+            "intermediate",
+            "bad"
         ],
         "departures_board": [
             "realtime"
@@ -3201,6 +3223,7 @@
             "Rue Neuve Saint-Pierre",
             "Rue de l'Hôtel Saint-Paul",
             "Rue Beautreillis",
+            "Rue du Petit Musc",
             "Rue de Sully",
             "Rue Bassompierre",
             "Rue au Maire",
@@ -4372,9 +4395,10 @@
             "Péristyle de Beaujolais",
             "Passage de Beaujolais",
             "Cour Vendôme",
-            "Place Maurice Barrès",
+            "Place Alfred-et-Lucie-Dreyfus",
             "Port du Louvre",
             "Port de la Concorde",
+            "Voie B/2",
             "Place Gaillon",
             "Allée Andrée Jacob",
             "Rue du Jour",
@@ -4696,7 +4720,7 @@
             "Rue Jean Varenne",
             "Place des Combattants en Afrique du Nord",
             "Rue de Bercy",
-            "Place Alfred Dreyfus",
+            "Voie DH/15",
             "Place Gilbert Privat",
             "Passage de la Hutte au Garde",
             "Place Jacques Demy",
@@ -4972,6 +4996,7 @@
             "Place Marie-Madeleine Fourcade",
             "Voie CV/15",
             "Allée Jean Macheras",
+            "Passage Anna Waisman",
             "Allée Yvonne Beauvais",
             "Petite Ceinture",
             "Place Flora Tristan",
@@ -5491,6 +5516,7 @@
             "Place Noël Veg",
             "Cours des Avocats",
             "Quai de Metz",
+            "Rue Jean François Lépine",
             "Impasse de la Chapelle",
             "Rue des Longues Raies",
             "Place Jean Pronteau",
@@ -5503,7 +5529,6 @@
             "Rue du Général Brunet",
             "Allée du Père Julien Dhuit",
             "Dalle Keller",
-            "Passage de Choiseul",
             "Galerie Antarès",
             "Passerelle Lambeau",
             "Promenade Bernard Zehrfuss",
@@ -5532,7 +5557,6 @@
             "Rue Schutzenberger",
             "Parvis Alan Turing",
             "Rue Marie de France",
-            "Rue du Petit Musc",
             "Avenue de Saint-Mandé",
             "Chemin Amiot",
             "Avenue des Combattants Étrangers Morts Pour la France",
@@ -5609,7 +5633,6 @@
             "Place Jean de Bueil",
             "Parvis Jean-Maurice Verdier",
             "Place Claude Moncorgé",
-            "rue de rennes",
             "Cité Pigalle",
             "Cité Marthe Condat",
             "Allée Maria Doriath",
@@ -6797,7 +6820,6 @@
             "Q438769",
             "Q200790",
             "Q22939449",
-            "Q171826",
             "Q2399675",
             "Q312258",
             "Q365259",
@@ -7286,8 +7308,10 @@
         ],
         "check_date:tactile_paving": [
             "2023-09-01",
+            "2026-12-22",
             "2026-12-19",
             "2023-07-10",
+            "2026-12-21",
             "2026-12-17"
         ],
         "junction": [
@@ -7584,6 +7608,7 @@
             "il y a un panneau interdit aux piétons et un panneau piste cyclable obligatoire",
             "Un panneau sur le terrain présente cette voie circulaire comme l'allée des frères Voisin. Pour la commune, elle s'appelle CT/15. Les points adresses sont ceux relevés sur ce panneau d'information",
             "Mireille Hartuch",
+            "Place Maurice-Barrès jusqu'en décembre 2026",
             "cette rue est fermée aux voitures par des barrières aux deux extrémités",
             "Entrée piétons",
             "Sortie uniquement",
@@ -8990,6 +9015,7 @@
             "Passerelle Richerand",
             "Passage Mirès",
             "Place des Nations-Unies",
+            "Place Alfred Dreyfus",
             "Place Constantin Pecqueur",
             "Place des Grandes Rigoles",
             "Rue du Grenier sur l'Eau",
@@ -9286,7 +9312,6 @@
             "BMO arrêté n°2014 P 0108",
             "FR:zone30",
             "BMO arrêté n°2013 P 0757",
-            "BMO arrêté n°2011-048",
             "BMO arrêté n°2014P0193",
             "FR:living_street",
             "FR:urban",
@@ -10314,6 +10339,7 @@
             "2024-11-05",
             "2023-08-31",
             "2026-03-21",
+            "2026-12-23",
             "2025-10-26",
             "2026-07-18",
             "2026-10-26",
@@ -10517,6 +10543,7 @@
             "2023-08-02",
             "2024-07-25",
             "2023-06-09",
+            "2026-12-22",
             "2024-10-12",
             "2022-04-04",
             "2024-02-12",
@@ -10526,6 +10553,7 @@
             "2026-08-03",
             "2021-02-05",
             "2021-02-19",
+            "2026-12-20",
             "2026-12-19",
             "2021-12-14",
             "2020-11-17",
@@ -10552,6 +10580,7 @@
             "2023-04-27",
             "2025-09-28",
             "2023-11-08",
+            "2026-12-23",
             "2023-04-08",
             "2024-12-04",
             "2024-05-16",
@@ -10584,6 +10613,7 @@
             "2026-11-21",
             "2023-05-31",
             "2024-10-22",
+            "2026-12-21",
             "2024-03-13",
             "2024-05-05",
             "2026-12-17",
@@ -10932,6 +10962,7 @@
             "2025-05-14",
             "2026-04-11",
             "2025-10-04",
+            "2026-12-22",
             "2026-12-19",
             "2023-07-04",
             "2025-07-21",
@@ -11304,6 +11335,9 @@
         ],
         "name:th": [
             "ปลัสดูกอลอแนลฟาเบียง"
+        ],
+        "disused:name:etymology:wikidata": [
+            "Q171826"
         ],
         "branch": [
             "Sorbonne Université"

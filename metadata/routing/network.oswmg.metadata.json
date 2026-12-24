@@ -34,14 +34,14 @@
   ],
   "spatial": null,
   "temporal": {
-    "updated": "2026-12-20T14:44:20+00:00",
+    "updated": "2026-12-24T15:16:20+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-19T21:20:56Z",
+      "Data Fetching": "2026-12-23T21:21:27Z",
       "Versioning Data": "2026-12-20T14:32:26Z",
-      "Data Pre-Processing": "2026-12-20T14:32:47Z",
-      "Data Quality Tool": "2026-12-20T14:33:22Z",
-      "Completeness Analysis": "2026-12-20T13:57:23Z",
-      "Statistical Charts": "2026-12-20T14:33:34Z",
+      "Data Pre-Processing": "2026-12-24T15:05:13Z",
+      "Data Quality Tool": "2026-12-24T15:15:07Z",
+      "Completeness Analysis": "2026-12-24T15:15:52Z",
+      "Statistical Charts": "2026-12-24T15:16:20Z",
       "OSWM Codebase Revision": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
       "Pipeline Success": "2026-12-20T14:22:09Z",
       "Wiki check for keys": "2026-12-20T14:44:20Z"
@@ -67,7 +67,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-20T14:44:20+00:00",
+    "generated_at": "2026-12-24T15:16:20+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
@@ -82,10 +82,10 @@
     "download_url": "https://opensidewalkmap.github.io/paris/data/routing/network.oswmg",
     "media_type": "application/octet-stream",
     "format": "OSWM Binary Graph",
-    "byte_size": 19734376,
+    "byte_size": 19733528,
     "checksum": {
       "algorithm": "SHA-256",
-      "value": "5d998313b2157fb776d51962f1ed7098310a0057c7cf55e54656f81d808fcc43"
+      "value": "ef804961e80002d5b5294190510eb2e6aeadc30f529a7a4c6f57f7f4e12c0d7d"
     }
   },
   "links": [
