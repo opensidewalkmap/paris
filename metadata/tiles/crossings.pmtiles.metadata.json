@@ -70,16 +70,16 @@
     "geometry": "https://opensidewalkmap.github.io/paris/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-25T15:19:21+00:00",
+    "updated": "2026-12-27T15:02:36+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-24T21:21:14Z",
+      "Data Fetching": "2026-12-26T21:21:21Z",
       "Versioning Data": "2026-12-20T14:32:26Z",
-      "Data Pre-Processing": "2026-12-25T15:04:41Z",
-      "Data Quality Tool": "2026-12-25T15:18:09Z",
-      "Completeness Analysis": "2026-12-25T15:19:02Z",
-      "Statistical Charts": "2026-12-25T15:19:21Z",
-      "OSWM Codebase Revision": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
-      "Pipeline Success": "2026-12-24T15:35:26Z",
+      "Data Pre-Processing": "2026-12-27T14:51:47Z",
+      "Data Quality Tool": "2026-12-27T15:01:31Z",
+      "Completeness Analysis": "2026-12-27T15:02:16Z",
+      "Statistical Charts": "2026-12-27T15:02:36Z",
+      "OSWM Codebase Revision": "4bbbb0a8a48c63c0c0f102fef0f49eb2dc6d1769",
+      "Pipeline Success": "2026-12-25T15:39:31Z",
       "Wiki check for keys": "2026-12-20T14:44:20Z"
     }
   },
@@ -101,11 +101,11 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-25T15:19:21+00:00",
+    "generated_at": "2026-12-27T15:02:36+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
-      "commit": "4bbbb0a8a48c63c0c0f102fef0f49eb2dc6d1769",
-      "commit_date": "2026-12-24T19:54:02-03:00"
+      "commit": "4d7e75d70e7b82c27fb8e0f53ad991e2dc505aa7",
+      "commit_date": "2026-12-25T20:54:58-03:00"
     },
     "source_root": "data",
     "deterministic": true
@@ -116,10 +116,10 @@
     "download_url": "https://opensidewalkmap.github.io/paris/data/tiles/crossings.pmtiles",
     "media_type": "application/vnd.pmtiles",
     "format": "PMTiles",
-    "byte_size": 56316464,
+    "byte_size": 56315572,
     "checksum": {
       "algorithm": "SHA-256",
-      "value": "8f3561811c4cbd8274dfe457f9e1b4cee737c1ea8a94d44b1db729659e1661d6"
+      "value": "6c2da2ceb017e37e2ba999cbc4528f1b1264d3cdf0c6c197bdb007586f128769"
     }
   },
   "links": [
