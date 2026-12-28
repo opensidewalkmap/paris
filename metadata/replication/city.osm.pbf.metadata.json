@@ -34,14 +34,14 @@
   ],
   "spatial": null,
   "temporal": {
-    "updated": "2026-12-27T15:50:02+00:00",
+    "updated": "2026-12-28T18:16:08+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-26T21:21:21Z",
+      "Data Fetching": "2026-12-27T21:21:36Z",
       "Versioning Data": "2026-12-27T15:34:52Z",
-      "Data Pre-Processing": "2026-12-27T15:35:08Z",
-      "Data Quality Tool": "2026-12-27T15:35:35Z",
-      "Completeness Analysis": "2026-12-27T15:02:16Z",
-      "Statistical Charts": "2026-12-27T15:35:44Z",
+      "Data Pre-Processing": "2026-12-28T18:05:34Z",
+      "Data Quality Tool": "2026-12-28T18:15:12Z",
+      "Completeness Analysis": "2026-12-28T18:15:51Z",
+      "Statistical Charts": "2026-12-28T18:16:08Z",
       "OSWM Codebase Revision": "4d7e75d70e7b82c27fb8e0f53ad991e2dc505aa7",
       "Pipeline Success": "2026-12-27T15:22:10Z",
       "Wiki check for keys": "2026-12-27T15:50:02Z"
@@ -65,7 +65,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-27T15:50:02+00:00",
+    "generated_at": "2026-12-28T18:16:08+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "4d7e75d70e7b82c27fb8e0f53ad991e2dc505aa7",
@@ -80,10 +80,10 @@
     "download_url": "https://opensidewalkmap.github.io/paris/data/replication/city.osm.pbf",
     "media_type": "application/octet-stream",
     "format": "PBF",
-    "byte_size": 44742238,
+    "byte_size": 44747570,
     "checksum": {
       "algorithm": "SHA-256",
-      "value": "7fc31524a4de64e90674f7ce4390c99d6c88b393f328b318e67cff531bb61628"
+      "value": "e26d07d6b59005d6ca7222a5c4f446ae45e6f8564d3eab79322bbf12aa19893c"
     }
   },
   "links": [

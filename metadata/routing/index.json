@@ -70,14 +70,14 @@
     "geometry": "https://opensidewalkmap.github.io/paris/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-27T15:50:02+00:00",
+    "updated": "2026-12-28T18:16:08+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-26T21:21:21Z",
+      "Data Fetching": "2026-12-27T21:21:36Z",
       "Versioning Data": "2026-12-27T15:34:52Z",
-      "Data Pre-Processing": "2026-12-27T15:35:08Z",
-      "Data Quality Tool": "2026-12-27T15:35:35Z",
-      "Completeness Analysis": "2026-12-27T15:02:16Z",
-      "Statistical Charts": "2026-12-27T15:35:44Z",
+      "Data Pre-Processing": "2026-12-28T18:05:34Z",
+      "Data Quality Tool": "2026-12-28T18:15:12Z",
+      "Completeness Analysis": "2026-12-28T18:15:51Z",
+      "Statistical Charts": "2026-12-28T18:16:08Z",
       "OSWM Codebase Revision": "4d7e75d70e7b82c27fb8e0f53ad991e2dc505aa7",
       "Pipeline Success": "2026-12-27T15:22:10Z",
       "Wiki check for keys": "2026-12-27T15:50:02Z"
@@ -103,7 +103,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-27T15:50:02+00:00",
+    "generated_at": "2026-12-28T18:16:08+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "4d7e75d70e7b82c27fb8e0f53ad991e2dc505aa7",
@@ -122,7 +122,7 @@
       "byte_size": 3097,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "fd9f58a61fdcbedc355e979b99a8b0fc6205e5297426e2e3afac62238d6a813e"
+        "value": "425e7804129f4bdf137e7a575c98c591386c71513149048c257dc1995aaed647"
       }
     },
     {
@@ -131,10 +131,10 @@
       "metadata": "https://opensidewalkmap.github.io/paris/metadata/routing/network.oswmg.metadata.json",
       "media_type": "application/octet-stream",
       "format": "OSWM Binary Graph",
-      "byte_size": 19734696,
+      "byte_size": 19734960,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "8e2c918e6a42c96f8c3c046e49c61be5eec9dde0042a8e765149cd1218682f54"
+        "value": "e58f2eb00c2f162b607befa8f8b146248ab46e45c22aa5ce871c9e3627513ecc"
       }
     },
     {
@@ -143,10 +143,10 @@
       "metadata": "https://opensidewalkmap.github.io/paris/metadata/routing/network.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 8611374,
+      "byte_size": 8614582,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "4c8565ed7ba253002f3aeacce5641ea271935770e7c2ecbaa2bb4510cd630d1a"
+        "value": "f3ebfc8def799c66e4ba261e2c83c614c87efb12b21f1d43b628c8eb9924f91b"
       }
     },
     {
@@ -155,10 +155,10 @@
       "metadata": "https://opensidewalkmap.github.io/paris/metadata/routing/network.pmtiles.metadata.json",
       "media_type": "application/vnd.pmtiles",
       "format": "PMTiles",
-      "byte_size": 32251847,
+      "byte_size": 32251981,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "9b0958b93fc49e92985b773eb04dae4b517f0a247c1e2bf8abdc3e20c3ec0148"
+        "value": "35c27ff9445285f5d049a01edef00e21420d1aabb15c2bbfd09a979d6a35d1e7"
       }
     },
     {
@@ -170,7 +170,7 @@
       "byte_size": 3923,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "148df3bfaab81067fa886880a2f01804d95710921da9b95323407728ce38150e"
+        "value": "e6a85c270a7e35cd9623b719c878662dc61677a62801af161872ff9faff2ce77"
       }
     },
     {
@@ -182,7 +182,7 @@
       "byte_size": 18033788,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "5c67fc1b04c07c49ca51a8168d49d659cec0349a389f3f47207105b4ee48f692"
+        "value": "24eea3b945ec0e18cf6593b1a02feadd315c3b388d400da6f170762256c5353b"
       }
     },
     {
@@ -194,7 +194,7 @@
       "byte_size": 220,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "33c45ac8dd0538d6ad536f82dc91a690343af9568831cd49822d598ca2438cd0"
+        "value": "631162fb3628f5c204bb54fedaef4b9f234cd968cb8017f56cc340e73f304a41"
       }
     }
   ],
