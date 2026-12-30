@@ -70,16 +70,16 @@
     "geometry": "https://opensidewalkmap.github.io/paris/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-29T16:21:47+00:00",
+    "updated": "2026-12-30T15:44:01+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-28T21:21:02Z",
+      "Data Fetching": "2026-12-29T21:22:51Z",
       "Versioning Data": "2026-12-27T15:34:52Z",
-      "Data Pre-Processing": "2026-12-29T16:01:12Z",
-      "Data Quality Tool": "2026-12-29T16:13:32Z",
-      "Completeness Analysis": "2026-12-29T16:14:29Z",
-      "Statistical Charts": "2026-12-29T16:21:47Z",
+      "Data Pre-Processing": "2026-12-30T15:33:05Z",
+      "Data Quality Tool": "2026-12-30T15:42:55Z",
+      "Completeness Analysis": "2026-12-30T15:43:41Z",
+      "Statistical Charts": "2026-12-30T15:44:01Z",
       "OSWM Codebase Revision": "4d7e75d70e7b82c27fb8e0f53ad991e2dc505aa7",
-      "Pipeline Success": "2026-12-28T18:31:08Z",
+      "Pipeline Success": "2026-12-29T16:45:25Z",
       "Wiki check for keys": "2026-12-27T15:50:02Z"
     }
   },
@@ -101,7 +101,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-29T16:21:47+00:00",
+    "generated_at": "2026-12-30T15:44:01+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "4d7e75d70e7b82c27fb8e0f53ad991e2dc505aa7",
@@ -117,10 +117,10 @@
       "metadata": "https://opensidewalkmap.github.io/paris/metadata/tiles/crossings.pmtiles.metadata.json",
       "media_type": "application/vnd.pmtiles",
       "format": "PMTiles",
-      "byte_size": 56316230,
+      "byte_size": 56337223,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "cd038c7094beed2424ae73f118f5c30271050b40fd5d3850923964526063155d"
+        "value": "b1a23e0466d02b2410a4038fe6fea5ed76d8bd7ace083ea3f29bdb84dca66c7a"
       }
     },
     {
@@ -129,10 +129,10 @@
       "metadata": "https://opensidewalkmap.github.io/paris/metadata/tiles/informal_footways.pmtiles.metadata.json",
       "media_type": "application/vnd.pmtiles",
       "format": "PMTiles",
-      "byte_size": 36087240,
+      "byte_size": 36108605,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "862efc251a6fa67cfd3929765f810e42919601f9c089b01177539e4b55eadf5c"
+        "value": "3114c936d0e5449c699332524d9e7a674ef201722bf1a04b3e8713976a84e8e4"
       }
     },
     {
@@ -141,10 +141,10 @@
       "metadata": "https://opensidewalkmap.github.io/paris/metadata/tiles/kerbs.pmtiles.metadata.json",
       "media_type": "application/vnd.pmtiles",
       "format": "PMTiles",
-      "byte_size": 56284310,
+      "byte_size": 56341031,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "6d918561faffdb6fa4cf4e21bc0abae54b7b4113fd600e6efe0c7898c85ede83"
+        "value": "e9007305eadd1598eaf5a1c55e3a3963a11bfc34adbb4a4c07b82e36e2d830fb"
       }
     },
     {
@@ -153,10 +153,10 @@
       "metadata": "https://opensidewalkmap.github.io/paris/metadata/tiles/main_footways.pmtiles.metadata.json",
       "media_type": "application/vnd.pmtiles",
       "format": "PMTiles",
-      "byte_size": 55745230,
+      "byte_size": 55775534,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "c95962d56f0cfb45defd6f82931c7d652cf6b048a196ce73d060d35b96583e0e"
+        "value": "e7b5f2830357eb94dc7ed75d398a3395657ba7c702372934dc25bc17e2aba280"
       }
     },
     {
@@ -165,10 +165,10 @@
       "metadata": "https://opensidewalkmap.github.io/paris/metadata/tiles/pedestrian_areas.pmtiles.metadata.json",
       "media_type": "application/vnd.pmtiles",
       "format": "PMTiles",
-      "byte_size": 51073319,
+      "byte_size": 51108685,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "e2b88e9533f8092fb0c9523424653a5b55bded764150a2be26f4db16f9fa30d2"
+        "value": "846c87ef60740ef3e7d723cee0a60fd1a80819fe5261a70e69d92a012326025e"
       }
     },
     {
@@ -177,10 +177,10 @@
       "metadata": "https://opensidewalkmap.github.io/paris/metadata/tiles/potential_footways.pmtiles.metadata.json",
       "media_type": "application/vnd.pmtiles",
       "format": "PMTiles",
-      "byte_size": 75552893,
+      "byte_size": 75597380,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "8f0cc519a9fcffa2d3a2557605548e3fabce28c011b4273eaa1f1877a9bf1f99"
+        "value": "29174238df6ee57fbcb44e90f019f606714f6f5e536dc12dd431a790f856205e"
       }
     },
     {
@@ -189,10 +189,10 @@
       "metadata": "https://opensidewalkmap.github.io/paris/metadata/tiles/sidewalks.pmtiles.metadata.json",
       "media_type": "application/vnd.pmtiles",
       "format": "PMTiles",
-      "byte_size": 62533623,
+      "byte_size": 62580499,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "0581f8e88f19d5dcca7657983a2fbcb1df47e6c42f77f3fe24ab1e4c2131fbda"
+        "value": "c4ecc4a7c0a763bffad344c1438a8e09e6b63540dcb0fa5b8749fc32f5a7bb2d"
       }
     },
     {
@@ -201,10 +201,10 @@
       "metadata": "https://opensidewalkmap.github.io/paris/metadata/tiles/stairways.pmtiles.metadata.json",
       "media_type": "application/vnd.pmtiles",
       "format": "PMTiles",
-      "byte_size": 59691000,
+      "byte_size": 59728807,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "fd689ecf7172300ace90e103771557ba0cee6c8604f4344d0528c3fe3f764489"
+        "value": "23bcb4df9e1f7ef8140b1a43face210a1b82ee7e6da68ef0fb6197f729ea96b5"
       }
     },
     {
@@ -216,7 +216,7 @@
       "byte_size": 1661,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "9ef9c1c383c49b8737770bf0bbeaaba47a53abebf3298b471276d130332ca68a"
+        "value": "9408406affa8fbf2ba64427af5484395e23f89b203dfb8fb263b0ff9dd47c091"
       }
     }
   ],

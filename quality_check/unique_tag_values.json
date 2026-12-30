@@ -468,6 +468,19 @@
         "shelter": [
             "yes"
         ],
+        "fixme": [
+            "améliorer tracé",
+            "fixme=à mettre à jour avec agrandissement 2026",
+            "contours à améliorer avec photos 2027 (ou OpenDataParis à jour)",
+            "périmètre à ajuster (ce tracé de visu)",
+            "à mettre à jour avec agrandissement 2025",
+            "travaux",
+            "périmètre à préciser (travaux se finissent en août 23)",
+            "trottoir a été élargi sur portion Est, à améliorer",
+            "contours à améliorer après trvaux et si sources disponibles",
+            "à mettre à jour avec agrandissement 2026",
+            "améliorable"
+        ],
         "vehicle": [
             "no"
         ],
@@ -502,19 +515,6 @@
         ],
         "name:fr": [
             "Place de la Concorde"
-        ],
-        "fixme": [
-            "améliorer tracé",
-            "fixme=à mettre à jour avec agrandissement 2026",
-            "contours à améliorer avec photos 2027 (ou OpenDataParis à jour)",
-            "périmètre à ajuster (ce tracé de visu)",
-            "à mettre à jour avec agrandissement 2025",
-            "travaux",
-            "périmètre à préciser (travaux se finissent en août 23)",
-            "trottoir a été élargi sur portion Est, à améliorer",
-            "contours à améliorer après trvaux et si sources disponibles",
-            "à mettre à jour avec agrandissement 2026",
-            "améliorable"
         ],
         "footway": [
             "sidewalk"
@@ -741,6 +741,7 @@
             "2026-12-27",
             "2024-10-16",
             "2026-12-22",
+            "2026-12-29",
             "2026-12-25",
             "2023-11-11",
             "2026-12-26",
@@ -1330,6 +1331,10 @@
         "source:position": [
             "BD Ortho 2019"
         ],
+        "fixme": [
+            "horaires d'accès à préciser",
+            "à valider à la fin des travaux prévus en mai 2026"
+        ],
         "vehicle": [
             "no"
         ],
@@ -1353,10 +1358,6 @@
         ],
         "name:fr": [
             "Place de la Concorde"
-        ],
-        "fixme": [
-            "horaires d'accès à préciser",
-            "à valider à la fin des travaux prévus en mai 2026"
         ],
         "crossing:continuous": [
             "yes"
@@ -1556,6 +1557,7 @@
             "2026-04-02",
             "2024-09-17",
             "2024-03-13",
+            "2026-12-29",
             "2026-12-20",
             "2026-12-25",
             "2026-12-19",
@@ -1669,8 +1671,8 @@
         ],
         "crossing": [
             "traffic_signals",
-            "marked",
             "uncontrolled",
+            "marked",
             "unmarked",
             "uncontrolled;traffic_signals",
             "marked;uncontrolled",
@@ -1908,6 +1910,9 @@
         "operator": [
             "Maire de Paris dans le respect des prescriptions prises par le préfet de police"
         ],
+        "red_turn:right:bicycle": [
+            "yes"
+        ],
         "name:etymology:wikidata": [
             "Q9685",
             "Q483453",
@@ -1923,6 +1928,7 @@
             "2026-12-19",
             "2022-04-15",
             "2026-12-21",
+            "2026-12-29",
             "2026-12-27",
             "2026-12-22",
             "2026-12-20",
@@ -1970,9 +1976,6 @@
             "-1",
             "1"
         ],
-        "red_turn:right:bicycle": [
-            "yes"
-        ],
         "traffic_sign:forward": [
             "FR:B30",
             "FR:B51",
@@ -2013,6 +2016,7 @@
         ],
         "check_date:traffic_signals:vibration": [
             "2026-12-22",
+            "2026-12-29",
             "2026-12-19",
             "2026-07-16",
             "2026-12-06",
@@ -2211,6 +2215,9 @@
         "traffic_signals:sound:button_operated": [
             "yes"
         ],
+        "fixme": [
+            "J'ai ajouté cet arrêt de la ligne 86, qui manquait. Il faudrait l'ajouter dans la bonne relation sur le modèle de l'arrêt Crozatier dans l'autre direction."
+        ],
         "kerb:left": [
             "lowered",
             "yes"
@@ -2235,6 +2242,7 @@
             "2026-12-19",
             "2026-12-22",
             "2026-11-07",
+            "2026-12-29",
             "2023-11-21",
             "2026-12-20",
             "2023-08-29",
@@ -2268,9 +2276,6 @@
         ],
         "departures_board": [
             "realtime"
-        ],
-        "fixme": [
-            "J'ai ajouté cet arrêt de la ligne 86, qui manquait. Il faudrait l'ajouter dans la bonne relation sur le modèle de l'arrêt Crozatier dans l'autre direction."
         ],
         "crossing:continuous": [
             "yes"
@@ -7326,6 +7331,7 @@
         ],
         "check_date:tactile_paving": [
             "2023-09-01",
+            "2026-12-29",
             "2026-12-22",
             "2026-12-19",
             "2023-07-10",
@@ -8829,6 +8835,44 @@
             "BD Ortho IGN",
             "BDOrtho IGN 2022"
         ],
+        "fixme": [
+            "Existe encore ? Still exists ?",
+            "resurvey",
+            "doute sur le nom de cette place",
+            "verifier si presence de double sens cyclable",
+            "\"Square René Binet\" ou \"Square Marcel Sembat\" ou \"Rue René Binet\" ?",
+            "probablement mal positionné",
+            "ne serait plus living_street à partir du 2",
+            "position approximative, à recaler sur le terrain",
+            "tronçon non aménagé en oct. 2026 qui va probablement devenir cyclestreet, à suivre",
+            "Il semble que certaines parties sont en asphalte et d'autres non.",
+            "périmètre à vérifier quand sources seront disponibles",
+            "vérifier existence et circulation",
+            "Rue aux écoles- ajout d'un trottoir traversant en plus des barrières",
+            "bicycle=no?",
+            "Check whether the path is correct inside building",
+            "*",
+            "level = 0 ou level = 1 ?",
+            "Vérifier où arrive l'escalier au niveau 0",
+            "tracé à préciser",
+            "Devrait se trouver sous l'escalier -3;-2 plus à l'est",
+            "vérifier nom",
+            "connection missing",
+            "Très approximatif, pour permettre au moins le routing",
+            "Emplacement très approximatif",
+            "tracé à améliorer",
+            "à affiner",
+            "ou name=Route de la Porte Jaune ? à vérifier de visu",
+            "à vérifier si ouverte 24/24 et 7/7 ou si barrières fermées à certains moments",
+            "horaires d'accès à préciser",
+            "source=hypothèse plausible",
+            "Check if there is a way without steps for i.e. wheelchairs",
+            "Chemin piéton ? Trop étroit pour une entrée de parking ?",
+            "recompter les marche pour chaque escalier",
+            "continue path?",
+            "pas sûr de moi pour highway=pedestrian. Mais les piétons aiment bien marcher dessus, surtout les enfants :-)",
+            "emplacement exact à vérifier"
+        ],
         "noexit": [
             "yes"
         ],
@@ -9118,43 +9162,6 @@
         ],
         "source:ref:FR:STIF": [
             "Île-de-France Mobilités - 01/2024"
-        ],
-        "fixme": [
-            "resurvey",
-            "doute sur le nom de cette place",
-            "verifier si presence de double sens cyclable",
-            "\"Square René Binet\" ou \"Square Marcel Sembat\" ou \"Rue René Binet\" ?",
-            "probablement mal positionné",
-            "ne serait plus living_street à partir du 2",
-            "position approximative, à recaler sur le terrain",
-            "tronçon non aménagé en oct. 2026 qui va probablement devenir cyclestreet, à suivre",
-            "Il semble que certaines parties sont en asphalte et d'autres non.",
-            "périmètre à vérifier quand sources seront disponibles",
-            "vérifier existence et circulation",
-            "Rue aux écoles- ajout d'un trottoir traversant en plus des barrières",
-            "bicycle=no?",
-            "Check whether the path is correct inside building",
-            "*",
-            "level = 0 ou level = 1 ?",
-            "Vérifier où arrive l'escalier au niveau 0",
-            "tracé à préciser",
-            "Devrait se trouver sous l'escalier -3;-2 plus à l'est",
-            "vérifier nom",
-            "connection missing",
-            "Très approximatif, pour permettre au moins le routing",
-            "Emplacement très approximatif",
-            "tracé à améliorer",
-            "à affiner",
-            "ou name=Route de la Porte Jaune ? à vérifier de visu",
-            "à vérifier si ouverte 24/24 et 7/7 ou si barrières fermées à certains moments",
-            "horaires d'accès à préciser",
-            "source=hypothèse plausible",
-            "Check if there is a way without steps for i.e. wheelchairs",
-            "Chemin piéton ? Trop étroit pour une entrée de parking ?",
-            "recompter les marche pour chaque escalier",
-            "continue path?",
-            "pas sûr de moi pour highway=pedestrian. Mais les piétons aiment bien marcher dessus, surtout les enfants :-)",
-            "emplacement exact à vérifier"
         ],
         "passenger_information_display": [
             "yes"
@@ -10231,6 +10238,7 @@
             "2025-05-09",
             "2026-05-28",
             "2023-12-19",
+            "2026-12-29",
             "2024-10-20",
             "2026-04-18"
         ],
@@ -10561,6 +10569,7 @@
         "check_date:surface": [
             "2025-02-14",
             "2021-10-08",
+            "2026-12-29",
             "2024-11-03",
             "2023-08-02",
             "2024-07-25",
@@ -10871,6 +10880,7 @@
             "2026-07-12",
             "2026-09-27",
             "2025-09-06",
+            "2026-12-29",
             "2026-08-26",
             "2026-11-23",
             "2023-04-09",
@@ -11052,6 +11062,7 @@
         "cycleway:surface": [
             "asphalt",
             "vegecol",
+            "sett",
             "concrete:plates",
             "concrete",
             "paving_stones"
@@ -11091,6 +11102,14 @@
         "priority": [
             "forward",
             "backward"
+        ],
+        "check_date:cycleway:surface": [
+            "2026-12-29",
+            "2026-07-20",
+            "2023-11-23",
+            "2024-11-16",
+            "2024-12-27",
+            "2024-08-11"
         ],
         "oneway:foot": [
             "no",
@@ -11292,13 +11311,6 @@
         "source:noname": [
             "survey, pas de plaques apposées sur ce terre-plein",
             "pas de plaque apposée, pas de nom sur cadastre"
-        ],
-        "check_date:cycleway:surface": [
-            "2026-07-20",
-            "2023-11-23",
-            "2024-11-16",
-            "2024-12-27",
-            "2024-08-11"
         ],
         "highway:area": [
             "pedestrian",
