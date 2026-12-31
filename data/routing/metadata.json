@@ -1,6 +1,6 @@
 {
   "analytical_network": {
-    "byte_size": 8610915,
+    "byte_size": 8610987,
     "feature_count": 101187,
     "filename": "network.parquet",
     "format": "GeoParquet"
@@ -12,13 +12,13 @@
       2.4697972,
       48.9027064
     ],
-    "byte_size": 19735196,
-    "cell_membership_count": 341629,
-    "directed_edge_count": 554372,
+    "byte_size": 19735340,
+    "cell_membership_count": 341631,
+    "directed_edge_count": 554376,
     "filename": "network.oswmg",
     "grid_cols": 206,
     "grid_rows": 113,
-    "node_count": 248522,
+    "node_count": 248524,
     "profile_count": 4,
     "profile_order": [
       "distance",
@@ -27,8 +27,8 @@
       "elderly"
     ],
     "schema_version": 2,
-    "segment_count": 277186,
-    "sha256": "e10874391003422931ce8d7cdf02f06087d3dabab0d77a496b9dedd1a2f480c2",
+    "segment_count": 277188,
+    "sha256": "a2f6e82cd40b0d8853ea3c65001dc16a192a4624df369fddbb50f0e2a6a6eece",
     "spatial_index": "uniform_grid",
     "topology_tolerance": 1e-05
   },
@@ -40,16 +40,16 @@
   },
   "elevation_provider_fingerprint": "a4a4bc7ab35d623e",
   "feature_count": 101187,
-  "generated_at": "2026-12-30T15:53:14.039980+00:00",
+  "generated_at": "2026-12-31T15:52:25.006035+00:00",
   "profile_audit": {
     "blind": {
       "grade_bands": {
         "0": 1,
-        "1-19": 2805,
-        "20-39": 5969,
-        "40-59": 50821,
-        "60-79": 32189,
-        "80-100": 9402
+        "1-19": 2807,
+        "20-39": 5967,
+        "40-59": 50818,
+        "60-79": 32191,
+        "80-100": 9403
       },
       "maximum_grade": 100,
       "mean_grade": 56.33,
@@ -60,10 +60,10 @@
         "incline": 16237,
         "kerb_detectability": 1848,
         "lighting": 2857,
-        "smoothness": 33365,
-        "surface": 25025,
+        "smoothness": 33366,
+        "surface": 25023,
         "tactile_paving": 8529,
-        "width": 12275
+        "width": 12276
       }
     },
     "elderly": {
@@ -83,11 +83,11 @@
         "cross_slope": 63,
         "crossing": 426,
         "incline": 26957,
-        "kerb": 4004,
+        "kerb": 4002,
         "lighting": 9,
         "smoothness": 31155,
-        "surface": 25037,
-        "width": 13535
+        "surface": 25038,
+        "width": 13536
       }
     },
     "wheelchair": {
@@ -107,10 +107,10 @@
         "cross_slope": 76,
         "crossing": 370,
         "incline": 24875,
-        "kerb": 4124,
+        "kerb": 4122,
         "smoothness": 29242,
-        "surface": 23024,
-        "width": 13516
+        "surface": 23025,
+        "width": 13517
       }
     }
   },

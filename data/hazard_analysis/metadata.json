@@ -6,7 +6,7 @@
     "stairs": 5922
   },
   "feature_count": 101187,
-  "generated_at": "2026-12-30T15:53:51.506824+00:00",
+  "generated_at": "2026-12-31T15:52:55.185395+00:00",
   "profile_audit": {
     "blind": {
       "most_common_decisive_rules": {
@@ -15,18 +15,18 @@
         "downhill_5_to_8_33": 11911,
         "downhill_8_33_to_12_5": 10050,
         "downhill_over_12_5": 15671,
-        "flush_without_tactile": 267,
+        "flush_without_tactile": 269,
         "lowered_without_tactile": 2124,
-        "surface_cobble_sett": 2744,
+        "surface_cobble_sett": 2742,
         "surface_gravel": 108,
         "surface_ground_earth_dirt": 583
       },
       "severity_counts": {
         "0": 53308,
         "1": 12622,
-        "2": 17043,
+        "2": 17041,
         "3": 17946,
-        "4": 268
+        "4": 270
       },
       "status_counts": {
         "hazard_detected": 47879,
