@@ -1044,6 +1044,7 @@ osm_id,feat_type,key,value,commentary
 2206863807,node,button_operated,no,"it may be referring to the crossing, may be OK"
 2206863808,node,button_operated,no,"it may be referring to the crossing, may be OK"
 2206863816,node,button_operated,yes,"it may be referring to the crossing, may be OK"
+2206863856,node,button_operated,no,"it may be referring to the crossing, may be OK"
 2206863861,node,button_operated,no,"it may be referring to the crossing, may be OK"
 2207102124,node,button_operated,no,"it may be referring to the crossing, may be OK"
 2208333160,node,button_operated,no,"it may be referring to the crossing, may be OK"
