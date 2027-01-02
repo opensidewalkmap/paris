@@ -1,6 +1,6 @@
 {
   "analytical_network": {
-    "byte_size": 8610988,
+    "byte_size": 8610969,
     "feature_count": 101187,
     "filename": "network.parquet",
     "format": "GeoParquet"
@@ -28,7 +28,7 @@
     ],
     "schema_version": 2,
     "segment_count": 277188,
-    "sha256": "4305850dc690a1658ca27db9443898cde19c61293a9e45f678dae81c1ec48374",
+    "sha256": "500b74054e8484a1e0447dc421781858db07e59185f4fa9f44c438fbb4fcaba9",
     "spatial_index": "uniform_grid",
     "topology_tolerance": 1e-05
   },
@@ -40,15 +40,15 @@
   },
   "elevation_provider_fingerprint": "a4a4bc7ab35d623e",
   "feature_count": 101187,
-  "generated_at": "2027-01-01T16:19:32.019200+00:00",
+  "generated_at": "2027-01-02T15:18:40.091042+00:00",
   "profile_audit": {
     "blind": {
       "grade_bands": {
         "0": 1,
         "1-19": 2807,
         "20-39": 5967,
-        "40-59": 50810,
-        "60-79": 32198,
+        "40-59": 50808,
+        "60-79": 32200,
         "80-100": 9404
       },
       "maximum_grade": 100,
@@ -60,8 +60,8 @@
         "incline": 16238,
         "kerb_detectability": 1848,
         "lighting": 2857,
-        "smoothness": 33373,
-        "surface": 25014,
+        "smoothness": 33378,
+        "surface": 25009,
         "tactile_paving": 8529,
         "width": 12277
       }
@@ -71,8 +71,8 @@
         "0": 1,
         "1-19": 16972,
         "20-39": 13505,
-        "40-59": 56463,
-        "60-79": 14191,
+        "40-59": 56461,
+        "60-79": 14193,
         "80-100": 55
       },
       "maximum_grade": 85,
@@ -83,10 +83,10 @@
         "cross_slope": 63,
         "crossing": 426,
         "incline": 26957,
-        "kerb": 4002,
+        "kerb": 4001,
         "lighting": 9,
-        "smoothness": 31163,
-        "surface": 25029,
+        "smoothness": 31169,
+        "surface": 25024,
         "width": 13537
       }
     },
@@ -107,9 +107,9 @@
         "cross_slope": 76,
         "crossing": 370,
         "incline": 24875,
-        "kerb": 4122,
-        "smoothness": 29250,
-        "surface": 23016,
+        "kerb": 4121,
+        "smoothness": 29256,
+        "surface": 23011,
         "width": 13518
       }
     }

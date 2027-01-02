@@ -6,7 +6,7 @@
     "stairs": 5922
   },
   "feature_count": 101187,
-  "generated_at": "2027-01-01T16:20:02.838461+00:00",
+  "generated_at": "2027-01-02T15:19:24.461099+00:00",
   "profile_audit": {
     "blind": {
       "most_common_decisive_rules": {
@@ -30,8 +30,8 @@
       },
       "status_counts": {
         "hazard_detected": 47879,
-        "insufficient_data": 38713,
-        "no_detected_hazard": 14595
+        "insufficient_data": 38712,
+        "no_detected_hazard": 14596
       }
     },
     "elderly": {
@@ -56,8 +56,8 @@
       },
       "status_counts": {
         "hazard_detected": 48948,
-        "insufficient_data": 37221,
-        "no_detected_hazard": 15018
+        "insufficient_data": 37220,
+        "no_detected_hazard": 15019
       }
     },
     "pedestrian": {
@@ -82,8 +82,8 @@
       },
       "status_counts": {
         "hazard_detected": 46680,
-        "insufficient_data": 38958,
-        "no_detected_hazard": 15549
+        "insufficient_data": 38957,
+        "no_detected_hazard": 15550
       }
     },
     "wheelchair": {
@@ -108,8 +108,8 @@
       },
       "status_counts": {
         "hazard_detected": 48853,
-        "insufficient_data": 37228,
-        "no_detected_hazard": 15106
+        "insufficient_data": 37227,
+        "no_detected_hazard": 15107
       }
     }
   },
